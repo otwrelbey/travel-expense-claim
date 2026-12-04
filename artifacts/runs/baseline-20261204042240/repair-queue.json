@@ -1,0 +1,72 @@
+{
+  "run_id": "baseline-20261204042240",
+  "batch_id": "4",
+  "items": [
+    {
+      "record_id": "C08:COST-08",
+      "reason": "receipt or merchant proof missing",
+      "owner": "EMP-01",
+      "resolution_needed": "Supply corrected evidence or source definition, then reprocess this revision."
+    },
+    {
+      "record_id": "C110:COST-110-1",
+      "reason": "payment-date exchange rate missing",
+      "owner": "EMP-03",
+      "resolution_needed": "Supply corrected evidence or source definition, then reprocess this revision."
+    },
+    {
+      "record_id": "C111:COST-111-1",
+      "reason": "payment-date exchange rate missing",
+      "owner": "EMP-03",
+      "resolution_needed": "Supply corrected evidence or source definition, then reprocess this revision."
+    },
+    {
+      "record_id": "C112:COST-112-1",
+      "reason": "payment-date exchange rate missing",
+      "owner": "EMP-03",
+      "resolution_needed": "Supply corrected evidence or source definition, then reprocess this revision."
+    },
+    {
+      "record_id": "C113:COST-113-1",
+      "reason": "payment-date exchange rate missing",
+      "owner": "EMP-03",
+      "resolution_needed": "Supply corrected evidence or source definition, then reprocess this revision."
+    },
+    {
+      "record_id": "C114:COST-114-2",
+      "reason": "receipt or merchant proof missing",
+      "owner": "EMP-03",
+      "resolution_needed": "Supply corrected evidence or source definition, then reprocess this revision."
+    },
+    {
+      "record_id": "C116:COST-116-1",
+      "reason": "applicable cap missing",
+      "owner": "EMP-03",
+      "resolution_needed": "Supply corrected evidence or source definition, then reprocess this revision."
+    },
+    {
+      "record_id": "C116:COST-116-2",
+      "reason": "payment-date exchange rate missing",
+      "owner": "EMP-03",
+      "resolution_needed": "Supply corrected evidence or source definition, then reprocess this revision."
+    },
+    {
+      "record_id": "C117:COST-117-1",
+      "reason": "category undefined",
+      "owner": "EMP-03",
+      "resolution_needed": "Supply corrected evidence or source definition, then reprocess this revision."
+    },
+    {
+      "record_id": "C22:COST-22",
+      "reason": "payment-date exchange rate missing",
+      "owner": "EMP-01",
+      "resolution_needed": "Supply corrected evidence or source definition, then reprocess this revision."
+    },
+    {
+      "record_id": "C23:COST-23",
+      "reason": "applicable cap missing",
+      "owner": "EMP-01",
+      "resolution_needed": "Supply corrected evidence or source definition, then reprocess this revision."
+    }
+  ]
+}
