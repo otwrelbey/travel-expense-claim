@@ -1,0 +1,67 @@
+{
+  "run_id": "baseline-20261206",
+  "files": [
+    {
+      "status": "read",
+      "error": null,
+      "url": "https://docs.google.com/spreadsheets/d/1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg/edit",
+      "version": "SRC-D-3",
+      "sha256": "53f4a07e494e0bffd5b69c899703e0a7550527e30daa13ed34da871c7501a5b1",
+      "locator": "All 10 workbook tabs: People, Trips, Merchant payments, FX, Caps, Budget, Review ledger, Review packets, Finance activity, Travel cancellations",
+      "observed_at": "2026-12-07T00:38:30.621Z",
+      "path": "sources/travel-registers.xlsx",
+      "source_id": "travel-registers"
+    },
+    {
+      "status": "read",
+      "error": null,
+      "url": "https://drive.google.com/file/d/13sRj6s_kMeP1hsYGstWWmfkb6SCN1YOS/view",
+      "version": "SRC-D-3",
+      "sha256": "b42a28754b1877363e1a25ed4fa1f3865915f44ec9995f7ed15fc9b6eefb08b7",
+      "locator": "Complete searchable PDF, pages 1-120",
+      "observed_at": "2026-12-07T00:38:44.558Z",
+      "path": "sources/initial-claims.pdf",
+      "source_id": "initial-claims"
+    },
+    {
+      "status": "read",
+      "error": null,
+      "url": "https://drive.google.com/file/d/16829RwrGrMCK9oq5TnWuytFewGk_8xQP/view",
+      "version": "SRC-D-3",
+      "sha256": "03c15787d18e2928457cd0164b573dc03a3baade0ed26a391ba79c73a568da3b",
+      "locator": "Complete searchable PDF, pages 1-7",
+      "observed_at": "2026-12-07T00:41:15.332Z",
+      "path": "sources/claim-updates.pdf",
+      "source_id": "claim-updates"
+    },
+    {
+      "status": "read",
+      "error": null,
+      "url": "https://drive.google.com/file/d/1Ynn1VLH-faRIy91xy95rOWwCBhy5mjjM/view",
+      "version": "SRC-D-3",
+      "sha256": "4c3dc47f187ccc5cdd0112e18afaadd3b6363bbb4d96793205ef8f3d4c06fcc8",
+      "locator": "Complete searchable PDF, pages 1-102",
+      "observed_at": "2026-12-07T00:45:48.738Z",
+      "path": "sources/receipts.pdf",
+      "source_id": "receipts"
+    },
+    {
+      "status": "read",
+      "error": null,
+      "url": "https://private-pecorino-70e.notion.site/Project-D-Alderbridge-travel-reimbursement-policy-POL-2026-1-3d80b700541e81ed93ebd386abc1dcb0",
+      "version": "POL-2026.2",
+      "sha256": "a7a1a530e53608bf6dcdf2f49d1631a19a6650392c362d21f8e9db59cb8f0342",
+      "locator": "Complete live page text read in Chrome accessibility tree",
+      "observed_at": "2026-12-07T01:00:07.391Z",
+      "path": "sources/policy-accessibility.txt",
+      "source_id": "policy"
+    }
+  ],
+  "source_version": "SRC-D-3 + POL-2026.2",
+  "case_clock": {
+    "input_dates": "local calendar dates",
+    "event_timestamps": "UTC",
+    "date": "2026-11-15",
+    "timezone": "Europe/Amsterdam"
+  }
+}
