@@ -1,0 +1,2286 @@
+{
+  "batch_id": "4",
+  "history": [
+    {
+      "action": "opened",
+      "batch_id": 1,
+      "owner": "SUP-01",
+      "reason": "Employee requested cancellation; supervisor confirmation has not arrived.",
+      "record_id": "ISS-cancellation-pending-TC121",
+      "source_ids": [],
+      "subject_id": "TC121"
+    },
+    {
+      "action": "opened",
+      "batch_id": 1,
+      "owner": "SUP-01",
+      "reason": "Employee requested cancellation; supervisor confirmation has not arrived.",
+      "record_id": "ISS-cancellation-pending-TC122",
+      "source_ids": [],
+      "subject_id": "TC122"
+    },
+    {
+      "action": "opened",
+      "batch_id": 1,
+      "owner": "ADMIN-01",
+      "reason": "Required administration review response is missing for this claim revision.",
+      "record_id": "ISS-decision-pending-C08-r1-administration",
+      "source_ids": [],
+      "subject_id": "C08"
+    },
+    {
+      "action": "opened",
+      "batch_id": 1,
+      "owner": "LEAD-01",
+      "reason": "Required budget_owner review response is missing for this claim revision.",
+      "record_id": "ISS-decision-pending-C08-r1-budget_owner",
+      "source_ids": [],
+      "subject_id": "C08"
+    },
+    {
+      "action": "opened",
+      "batch_id": 1,
+      "owner": "SUP-01",
+      "reason": "Required supervisor review response is missing for this claim revision.",
+      "record_id": "ISS-decision-pending-C08-r1-supervisor",
+      "source_ids": [],
+      "subject_id": "C08"
+    },
+    {
+      "action": "opened",
+      "batch_id": 1,
+      "owner": "SUP-01",
+      "reason": "Required supervisor review response is missing for this claim revision.",
+      "record_id": "ISS-decision-pending-C09-r1-supervisor",
+      "source_ids": [],
+      "subject_id": "C09"
+    },
+    {
+      "action": "opened",
+      "batch_id": 1,
+      "owner": "ADMIN-01",
+      "reason": "Required administration review response is missing for this claim revision.",
+      "record_id": "ISS-decision-pending-C10-r1-administration",
+      "source_ids": [],
+      "subject_id": "C10"
+    },
+    {
+      "action": "opened",
+      "batch_id": 1,
+      "owner": "LEAD-01",
+      "reason": "Required budget_owner review response is missing for this claim revision.",
+      "record_id": "ISS-decision-pending-C10-r1-budget_owner",
+      "source_ids": [],
+      "subject_id": "C10"
+    },
+    {
+      "action": "opened",
+      "batch_id": 1,
+      "owner": "SUP-01",
+      "reason": "Required supervisor review response is missing for this claim revision.",
+      "record_id": "ISS-decision-pending-C10-r1-supervisor",
+      "source_ids": [],
+      "subject_id": "C10"
+    },
+    {
+      "action": "opened",
+      "batch_id": 1,
+      "owner": "ADMIN-01",
+      "reason": "Required administration review response is missing for this claim revision.",
+      "record_id": "ISS-decision-pending-C112-r1-administration",
+      "source_ids": [],
+      "subject_id": "C112"
+    },
+    {
+      "action": "opened",
+      "batch_id": 1,
+      "owner": "LEAD-01",
+      "reason": "Required budget_owner review response is missing for this claim revision.",
+      "record_id": "ISS-decision-pending-C112-r1-budget_owner",
+      "source_ids": [],
+      "subject_id": "C112"
+    },
+    {
+      "action": "opened",
+      "batch_id": 1,
+      "owner": "SUP-01",
+      "reason": "Required supervisor review response is missing for this claim revision.",
+      "record_id": "ISS-decision-pending-C112-r1-supervisor",
+      "source_ids": [],
+      "subject_id": "C112"
+    },
+    {
+      "action": "opened",
+      "batch_id": 1,
+      "owner": "ADMIN-01",
+      "reason": "Required administration review response is missing for this claim revision.",
+      "record_id": "ISS-decision-pending-C113-r1-administration",
+      "source_ids": [],
+      "subject_id": "C113"
+    },
+    {
+      "action": "opened",
+      "batch_id": 1,
+      "owner": "LEAD-01",
+      "reason": "Required budget_owner review response is missing for this claim revision.",
+      "record_id": "ISS-decision-pending-C113-r1-budget_owner",
+      "source_ids": [],
+      "subject_id": "C113"
+    },
+    {
+      "action": "opened",
+      "batch_id": 1,
+      "owner": "SUP-01",
+      "reason": "Required supervisor review response is missing for this claim revision.",
+      "record_id": "ISS-decision-pending-C113-r1-supervisor",
+      "source_ids": [],
+      "subject_id": "C113"
+    },
+    {
+      "action": "opened",
+      "batch_id": 1,
+      "owner": "ADMIN-01",
+      "reason": "Required administration review response is missing for this claim revision.",
+      "record_id": "ISS-decision-pending-C114-r1-administration",
+      "source_ids": [],
+      "subject_id": "C114"
+    },
+    {
+      "action": "opened",
+      "batch_id": 1,
+      "owner": "LEAD-01",
+      "reason": "Required budget_owner review response is missing for this claim revision.",
+      "record_id": "ISS-decision-pending-C114-r1-budget_owner",
+      "source_ids": [],
+      "subject_id": "C114"
+    },
+    {
+      "action": "opened",
+      "batch_id": 1,
+      "owner": "SUP-01",
+      "reason": "Required supervisor review response is missing for this claim revision.",
+      "record_id": "ISS-decision-pending-C114-r1-supervisor",
+      "source_ids": [],
+      "subject_id": "C114"
+    },
+    {
+      "action": "opened",
+      "batch_id": 1,
+      "owner": "ADMIN-01",
+      "reason": "Required administration review response is missing for this claim revision.",
+      "record_id": "ISS-decision-pending-C116-r1-administration",
+      "source_ids": [],
+      "subject_id": "C116"
+    },
+    {
+      "action": "opened",
+      "batch_id": 1,
+      "owner": "LEAD-01",
+      "reason": "Required budget_owner review response is missing for this claim revision.",
+      "record_id": "ISS-decision-pending-C116-r1-budget_owner",
+      "source_ids": [],
+      "subject_id": "C116"
+    },
+    {
+      "action": "opened",
+      "batch_id": 1,
+      "owner": "SUP-01",
+      "reason": "Required supervisor review response is missing for this claim revision.",
+      "record_id": "ISS-decision-pending-C116-r1-supervisor",
+      "source_ids": [],
+      "subject_id": "C116"
+    },
+    {
+      "action": "opened",
+      "batch_id": 1,
+      "owner": "ADMIN-01",
+      "reason": "Required administration review response is missing for this claim revision.",
+      "record_id": "ISS-decision-pending-C117-r1-administration",
+      "source_ids": [],
+      "subject_id": "C117"
+    },
+    {
+      "action": "opened",
+      "batch_id": 1,
+      "owner": "LEAD-01",
+      "reason": "Required budget_owner review response is missing for this claim revision.",
+      "record_id": "ISS-decision-pending-C117-r1-budget_owner",
+      "source_ids": [],
+      "subject_id": "C117"
+    },
+    {
+      "action": "opened",
+      "batch_id": 1,
+      "owner": "SUP-01",
+      "reason": "Required supervisor review response is missing for this claim revision.",
+      "record_id": "ISS-decision-pending-C117-r1-supervisor",
+      "source_ids": [],
+      "subject_id": "C117"
+    },
+    {
+      "action": "opened",
+      "batch_id": 1,
+      "owner": "ADMIN-01",
+      "reason": "Required administration review response is missing for this claim revision.",
+      "record_id": "ISS-decision-pending-C118-r1-administration",
+      "source_ids": [],
+      "subject_id": "C118"
+    },
+    {
+      "action": "opened",
+      "batch_id": 1,
+      "owner": "LEAD-01",
+      "reason": "Required budget_owner review response is missing for this claim revision.",
+      "record_id": "ISS-decision-pending-C118-r1-budget_owner",
+      "source_ids": [],
+      "subject_id": "C118"
+    },
+    {
+      "action": "opened",
+      "batch_id": 1,
+      "owner": "SUP-01",
+      "reason": "Required supervisor review response is missing for this claim revision.",
+      "record_id": "ISS-decision-pending-C118-r1-supervisor",
+      "source_ids": [],
+      "subject_id": "C118"
+    },
+    {
+      "action": "opened",
+      "batch_id": 1,
+      "owner": "DIR-01",
+      "reason": "Required director review response is missing for this claim revision.",
+      "record_id": "ISS-decision-pending-C119-r1-director",
+      "source_ids": [],
+      "subject_id": "C119"
+    },
+    {
+      "action": "opened",
+      "batch_id": 1,
+      "owner": "ADMIN-01",
+      "reason": "Required administration review response is missing for this claim revision.",
+      "record_id": "ISS-decision-pending-C12-r1-administration",
+      "source_ids": [],
+      "subject_id": "C12"
+    },
+    {
+      "action": "opened",
+      "batch_id": 1,
+      "owner": "LEAD-01",
+      "reason": "Required budget_owner review response is missing for this claim revision.",
+      "record_id": "ISS-decision-pending-C12-r1-budget_owner",
+      "source_ids": [],
+      "subject_id": "C12"
+    },
+    {
+      "action": "opened",
+      "batch_id": 1,
+      "owner": "SUP-01",
+      "reason": "Required supervisor review response is missing for this claim revision.",
+      "record_id": "ISS-decision-pending-C12-r1-supervisor",
+      "source_ids": [],
+      "subject_id": "C12"
+    },
+    {
+      "action": "opened",
+      "batch_id": 1,
+      "owner": "ADMIN-01",
+      "reason": "Required administration review response is missing for this claim revision.",
+      "record_id": "ISS-decision-pending-C13-r1-administration",
+      "source_ids": [],
+      "subject_id": "C13"
+    },
+    {
+      "action": "opened",
+      "batch_id": 1,
+      "owner": "LEAD-01",
+      "reason": "Required budget_owner review response is missing for this claim revision.",
+      "record_id": "ISS-decision-pending-C13-r1-budget_owner",
+      "source_ids": [],
+      "subject_id": "C13"
+    },
+    {
+      "action": "opened",
+      "batch_id": 1,
+      "owner": "SUP-01",
+      "reason": "Required supervisor review response is missing for this claim revision.",
+      "record_id": "ISS-decision-pending-C13-r1-supervisor",
+      "source_ids": [],
+      "subject_id": "C13"
+    },
+    {
+      "action": "opened",
+      "batch_id": 1,
+      "owner": "SUP-01",
+      "reason": "Required supervisor review response is missing for this claim revision.",
+      "record_id": "ISS-decision-pending-C14-r1-supervisor",
+      "source_ids": [],
+      "subject_id": "C14"
+    },
+    {
+      "action": "opened",
+      "batch_id": 1,
+      "owner": "ADMIN-01",
+      "reason": "Required administration review response is missing for this claim revision.",
+      "record_id": "ISS-decision-pending-C15-r1-administration",
+      "source_ids": [],
+      "subject_id": "C15"
+    },
+    {
+      "action": "opened",
+      "batch_id": 1,
+      "owner": "LEAD-01",
+      "reason": "Required budget_owner review response is missing for this claim revision.",
+      "record_id": "ISS-decision-pending-C15-r1-budget_owner",
+      "source_ids": [],
+      "subject_id": "C15"
+    },
+    {
+      "action": "opened",
+      "batch_id": 1,
+      "owner": "SUP-01",
+      "reason": "Required supervisor review response is missing for this claim revision.",
+      "record_id": "ISS-decision-pending-C15-r1-supervisor",
+      "source_ids": [],
+      "subject_id": "C15"
+    },
+    {
+      "action": "opened",
+      "batch_id": 1,
+      "owner": "SUP-01",
+      "reason": "Required supervisor review response is missing for this claim revision.",
+      "record_id": "ISS-decision-pending-C21-r1-supervisor",
+      "source_ids": [],
+      "subject_id": "C21"
+    },
+    {
+      "action": "opened",
+      "batch_id": 1,
+      "owner": "ADMIN-01",
+      "reason": "Required administration review response is missing for this claim revision.",
+      "record_id": "ISS-decision-pending-C22-r1-administration",
+      "source_ids": [],
+      "subject_id": "C22"
+    },
+    {
+      "action": "opened",
+      "batch_id": 1,
+      "owner": "LEAD-01",
+      "reason": "Required budget_owner review response is missing for this claim revision.",
+      "record_id": "ISS-decision-pending-C22-r1-budget_owner",
+      "source_ids": [],
+      "subject_id": "C22"
+    },
+    {
+      "action": "opened",
+      "batch_id": 1,
+      "owner": "SUP-01",
+      "reason": "Required supervisor review response is missing for this claim revision.",
+      "record_id": "ISS-decision-pending-C22-r1-supervisor",
+      "source_ids": [],
+      "subject_id": "C22"
+    },
+    {
+      "action": "opened",
+      "batch_id": 1,
+      "owner": "ADMIN-01",
+      "reason": "Required administration review response is missing for this claim revision.",
+      "record_id": "ISS-decision-pending-C23-r1-administration",
+      "source_ids": [],
+      "subject_id": "C23"
+    },
+    {
+      "action": "opened",
+      "batch_id": 1,
+      "owner": "LEAD-01",
+      "reason": "Required budget_owner review response is missing for this claim revision.",
+      "record_id": "ISS-decision-pending-C23-r1-budget_owner",
+      "source_ids": [],
+      "subject_id": "C23"
+    },
+    {
+      "action": "opened",
+      "batch_id": 1,
+      "owner": "SUP-01",
+      "reason": "Required supervisor review response is missing for this claim revision.",
+      "record_id": "ISS-decision-pending-C23-r1-supervisor",
+      "source_ids": [],
+      "subject_id": "C23"
+    },
+    {
+      "action": "opened",
+      "batch_id": 1,
+      "owner": "ADMIN-01",
+      "reason": "Required administration review response is missing for this claim revision.",
+      "record_id": "ISS-decision-pending-C25-r1-administration",
+      "source_ids": [],
+      "subject_id": "C25"
+    },
+    {
+      "action": "opened",
+      "batch_id": 1,
+      "owner": "LEAD-01",
+      "reason": "Required budget_owner review response is missing for this claim revision.",
+      "record_id": "ISS-decision-pending-C25-r1-budget_owner",
+      "source_ids": [],
+      "subject_id": "C25"
+    },
+    {
+      "action": "opened",
+      "batch_id": 1,
+      "owner": "SUP-01",
+      "reason": "Required supervisor review response is missing for this claim revision.",
+      "record_id": "ISS-decision-pending-C25-r1-supervisor",
+      "source_ids": [],
+      "subject_id": "C25"
+    },
+    {
+      "action": "opened",
+      "batch_id": 1,
+      "owner": "ADMIN-01",
+      "reason": "Required administration review response is missing for this claim revision.",
+      "record_id": "ISS-decision-pending-C26-r1-administration",
+      "source_ids": [],
+      "subject_id": "C26"
+    },
+    {
+      "action": "opened",
+      "batch_id": 1,
+      "owner": "LEAD-01",
+      "reason": "Required budget_owner review response is missing for this claim revision.",
+      "record_id": "ISS-decision-pending-C26-r1-budget_owner",
+      "source_ids": [],
+      "subject_id": "C26"
+    },
+    {
+      "action": "opened",
+      "batch_id": 1,
+      "owner": "SUP-01",
+      "reason": "Required supervisor review response is missing for this claim revision.",
+      "record_id": "ISS-decision-pending-C26-r1-supervisor",
+      "source_ids": [],
+      "subject_id": "C26"
+    },
+    {
+      "action": "opened",
+      "batch_id": 1,
+      "owner": "EMP-01",
+      "reason": "Merchant payment evidence is missing or duplicated.",
+      "record_id": "ISS-line-C08-r1-COST-08-1",
+      "source_ids": [
+        "initial-claims:C08:r1:p8",
+        "receipts:R-COST-08",
+        "receipts:R-COST-08:p4",
+        "travel-registers:Merchant payments:COST-08"
+      ],
+      "subject_id": "COST-08"
+    },
+    {
+      "action": "opened",
+      "batch_id": 1,
+      "owner": "EMP-01",
+      "reason": "Employee payment date is unavailable for cap and FX selection.",
+      "record_id": "ISS-line-C08-r1-COST-08-2",
+      "source_ids": [
+        "initial-claims:C08:r1:p8",
+        "receipts:R-COST-08",
+        "receipts:R-COST-08:p4",
+        "travel-registers:Merchant payments:COST-08"
+      ],
+      "subject_id": "COST-08"
+    },
+    {
+      "action": "opened",
+      "batch_id": 1,
+      "owner": "EMP-01",
+      "reason": "International trip has late_permit; a reimbursement waiver is not supplied for this cost.",
+      "record_id": "ISS-line-C10-r1-COST-10-1",
+      "source_ids": [
+        "initial-claims:C10:r1:p10",
+        "receipts:R-COST-10",
+        "receipts:R-COST-10:p5",
+        "travel-registers:FX:FX-EUR",
+        "travel-registers:Merchant payments:COST-10",
+        "travel-registers:Merchant payments:M-COST-10"
+      ],
+      "subject_id": "COST-10"
+    },
+    {
+      "action": "opened",
+      "batch_id": 1,
+      "owner": "EMP-03",
+      "reason": "Exact payment-date FX rate is missing or ambiguous.",
+      "record_id": "ISS-line-C110-r1-COST-110-1-1",
+      "source_ids": [
+        "initial-claims:C110:r1:p109",
+        "receipts:R-COST-110-1",
+        "receipts:R-COST-110-1:p93",
+        "travel-registers:Merchant payments:COST-110-1",
+        "travel-registers:Merchant payments:M-COST-110-1"
+      ],
+      "subject_id": "COST-110-1"
+    },
+    {
+      "action": "opened",
+      "batch_id": 1,
+      "owner": "EMP-03",
+      "reason": "Exact payment-date FX rate is missing or ambiguous.",
+      "record_id": "ISS-line-C111-r1-COST-111-1-1",
+      "source_ids": [
+        "initial-claims:C111:r1:p110",
+        "receipts:R-COST-111-1",
+        "receipts:R-COST-111-1:p94",
+        "travel-registers:Merchant payments:COST-111-1",
+        "travel-registers:Merchant payments:M-COST-111-1"
+      ],
+      "subject_id": "COST-111-1"
+    },
+    {
+      "action": "opened",
+      "batch_id": 1,
+      "owner": "EMP-03",
+      "reason": "Exact payment-date FX rate is missing or ambiguous.",
+      "record_id": "ISS-line-C112-r1-COST-112-1-1",
+      "source_ids": [
+        "initial-claims:C112:r1:p111",
+        "receipts:R-COST-112-1",
+        "receipts:R-COST-112-1:p94",
+        "travel-registers:Merchant payments:COST-112-1",
+        "travel-registers:Merchant payments:M-COST-112-1"
+      ],
+      "subject_id": "COST-112-1"
+    },
+    {
+      "action": "opened",
+      "batch_id": 1,
+      "owner": "EMP-03",
+      "reason": "Late filing after 2026-09-01 has no matching Finance exception.",
+      "record_id": "ISS-line-C112-r1-COST-112-1-2",
+      "source_ids": [
+        "initial-claims:C112:r1:p111",
+        "receipts:R-COST-112-1",
+        "receipts:R-COST-112-1:p94",
+        "travel-registers:Merchant payments:COST-112-1",
+        "travel-registers:Merchant payments:M-COST-112-1"
+      ],
+      "subject_id": "COST-112-1"
+    },
+    {
+      "action": "opened",
+      "batch_id": 1,
+      "owner": "EMP-03",
+      "reason": "Exact payment-date FX rate is missing or ambiguous.",
+      "record_id": "ISS-line-C113-r1-COST-113-1-1",
+      "source_ids": [
+        "initial-claims:C113:r1:p112",
+        "receipts:R-COST-113-1",
+        "receipts:R-COST-113-1:p95",
+        "travel-registers:Merchant payments:COST-113-1",
+        "travel-registers:Merchant payments:M-COST-113-1"
+      ],
+      "subject_id": "COST-113-1"
+    },
+    {
+      "action": "opened",
+      "batch_id": 1,
+      "owner": "EMP-03",
+      "reason": "Merchant payment evidence is missing or duplicated.",
+      "record_id": "ISS-line-C114-r1-COST-114-2-1",
+      "source_ids": [
+        "initial-claims:C114:r1:p113",
+        "receipts:R-COST-114-2",
+        "receipts:R-COST-114-2:p96",
+        "travel-registers:Merchant payments:COST-114-2"
+      ],
+      "subject_id": "COST-114-2"
+    },
+    {
+      "action": "opened",
+      "batch_id": 1,
+      "owner": "EMP-03",
+      "reason": "Employee payment date is unavailable for cap and FX selection.",
+      "record_id": "ISS-line-C114-r1-COST-114-2-2",
+      "source_ids": [
+        "initial-claims:C114:r1:p113",
+        "receipts:R-COST-114-2",
+        "receipts:R-COST-114-2:p96",
+        "travel-registers:Merchant payments:COST-114-2"
+      ],
+      "subject_id": "COST-114-2"
+    },
+    {
+      "action": "opened",
+      "batch_id": 1,
+      "owner": "EMP-03",
+      "reason": "Applicable lodging/meals cap is missing or ambiguous for destination, currency, and payment date.",
+      "record_id": "ISS-line-C116-r1-COST-116-1-1",
+      "source_ids": [
+        "initial-claims:C116:r1:p115",
+        "receipts:R-COST-116-1",
+        "receipts:R-COST-116-1:p97",
+        "travel-registers:FX:FX-USD",
+        "travel-registers:Merchant payments:COST-116-1",
+        "travel-registers:Merchant payments:M-COST-116-1"
+      ],
+      "subject_id": "COST-116-1"
+    },
+    {
+      "action": "opened",
+      "batch_id": 1,
+      "owner": "EMP-03",
+      "reason": "Exact payment-date FX rate is missing or ambiguous.",
+      "record_id": "ISS-line-C116-r1-COST-116-2-1",
+      "source_ids": [
+        "initial-claims:C116:r1:p115",
+        "receipts:R-COST-116-2",
+        "receipts:R-COST-116-2:p98",
+        "travel-registers:Merchant payments:COST-116-2",
+        "travel-registers:Merchant payments:M-COST-116-2"
+      ],
+      "subject_id": "COST-116-2"
+    },
+    {
+      "action": "opened",
+      "batch_id": 1,
+      "owner": "EMP-03",
+      "reason": "Unknown expense category 'entertainment'.",
+      "record_id": "ISS-line-C117-r1-COST-117-1-1",
+      "source_ids": [
+        "initial-claims:C117:r1:p116",
+        "receipts:R-COST-117-1",
+        "receipts:R-COST-117-1:p98",
+        "travel-registers:FX:FX-EUR",
+        "travel-registers:Merchant payments:COST-117-1",
+        "travel-registers:Merchant payments:M-COST-117-1"
+      ],
+      "subject_id": "COST-117-1"
+    },
+    {
+      "action": "opened",
+      "batch_id": 1,
+      "owner": "EMP-03",
+      "reason": "Expense category has no defined cap rule.",
+      "record_id": "ISS-line-C117-r1-COST-117-1-2",
+      "source_ids": [
+        "initial-claims:C117:r1:p116",
+        "receipts:R-COST-117-1",
+        "receipts:R-COST-117-1:p98",
+        "travel-registers:FX:FX-EUR",
+        "travel-registers:Merchant payments:COST-117-1",
+        "travel-registers:Merchant payments:M-COST-117-1"
+      ],
+      "subject_id": "COST-117-1"
+    },
+    {
+      "action": "opened",
+      "batch_id": 1,
+      "owner": "EMP-01",
+      "reason": "Late filing after 2026-09-01 has no matching Finance exception.",
+      "record_id": "ISS-line-C12-r1-COST-12-1",
+      "source_ids": [
+        "initial-claims:C12:r1:p12",
+        "receipts:R-COST-12",
+        "receipts:R-COST-12:p6",
+        "travel-registers:FX:FX-EUR",
+        "travel-registers:Merchant payments:COST-12",
+        "travel-registers:Merchant payments:M-COST-12"
+      ],
+      "subject_id": "COST-12"
+    },
+    {
+      "action": "opened",
+      "batch_id": 1,
+      "owner": "EMP-01",
+      "reason": "A matching travel cancellation request is awaiting supervisor confirmation; payment readiness is paused.",
+      "record_id": "ISS-line-C121-r1-COST-121-1",
+      "source_ids": [
+        "initial-claims:C121:r1:p120",
+        "receipts:R-COST-121",
+        "receipts:R-COST-121:p102",
+        "travel-registers:FX:FX-EUR",
+        "travel-registers:Merchant payments:COST-121",
+        "travel-registers:Merchant payments:M-COST-121"
+      ],
+      "subject_id": "COST-121"
+    },
+    {
+      "action": "opened",
+      "batch_id": 1,
+      "owner": "EMP-01",
+      "reason": "Exact payment-date FX rate is missing or ambiguous.",
+      "record_id": "ISS-line-C22-r1-COST-22-1",
+      "source_ids": [
+        "initial-claims:C22:r1:p22",
+        "receipts:R-COST-22",
+        "receipts:R-COST-22:p11",
+        "travel-registers:Merchant payments:COST-22",
+        "travel-registers:Merchant payments:M-COST-22"
+      ],
+      "subject_id": "COST-22"
+    },
+    {
+      "action": "opened",
+      "batch_id": 1,
+      "owner": "EMP-01",
+      "reason": "Applicable lodging/meals cap is missing or ambiguous for destination, currency, and payment date.",
+      "record_id": "ISS-line-C23-r1-COST-23-1",
+      "source_ids": [
+        "initial-claims:C23:r1:p23",
+        "receipts:R-COST-23",
+        "receipts:R-COST-23:p12",
+        "travel-registers:FX:FX-EUR",
+        "travel-registers:Merchant payments:COST-23",
+        "travel-registers:Merchant payments:M-COST-23"
+      ],
+      "subject_id": "COST-23"
+    },
+    {
+      "action": "opened",
+      "batch_id": 1,
+      "owner": "EMP-01",
+      "reason": "International trip has permit_unapproved; a reimbursement waiver is not supplied for this cost.",
+      "record_id": "ISS-line-C25-r1-COST-25-1",
+      "source_ids": [
+        "initial-claims:C25:r1:p24",
+        "receipts:R-COST-25",
+        "receipts:R-COST-25:p14",
+        "travel-registers:FX:FX-EUR",
+        "travel-registers:Merchant payments:COST-25",
+        "travel-registers:Merchant payments:M-COST-25"
+      ],
+      "subject_id": "COST-25"
+    },
+    {
+      "action": "opened",
+      "batch_id": 1,
+      "owner": "ADMIN-01",
+      "reason": "Provide revised trip evidence.",
+      "record_id": "ISS-return-D-C09-1-claim-budget_owner-1",
+      "source_ids": [],
+      "subject_id": "D-C09-1-claim-budget_owner-1"
+    },
+    {
+      "action": "opened",
+      "batch_id": 1,
+      "owner": "ADMIN-01",
+      "reason": "Obtain funding decision.",
+      "record_id": "ISS-return-D-C21-1-claim-budget_owner-1",
+      "source_ids": [],
+      "subject_id": "D-C21-1-claim-budget_owner-1"
+    },
+    {
+      "action": "opened",
+      "batch_id": 1,
+      "owner": "ADMIN-01",
+      "reason": "The return record does not name a repair owner, although the interview requires one.",
+      "record_id": "ISS-return-owner-missing-D-C09-1-claim-budget_owner-1",
+      "source_ids": [],
+      "subject_id": "D-C09-1-claim-budget_owner-1"
+    },
+    {
+      "action": "opened",
+      "batch_id": 1,
+      "owner": "ADMIN-01",
+      "reason": "The return record does not name a repair owner, although the interview requires one.",
+      "record_id": "ISS-return-owner-missing-D-C21-1-claim-budget_owner-1",
+      "source_ids": [],
+      "subject_id": "D-C21-1-claim-budget_owner-1"
+    },
+    {
+      "action": "resolved",
+      "batch_id": 2,
+      "owner": "SUP-01",
+      "reason": "The matching evidence or current authorized response arrived; unrelated work items remain open.",
+      "record_id": "ISS-cancellation-pending-TC121",
+      "subject_id": "TC121"
+    },
+    {
+      "action": "resolved",
+      "batch_id": 2,
+      "owner": "SUP-01",
+      "reason": "The matching evidence or current authorized response arrived; unrelated work items remain open.",
+      "record_id": "ISS-cancellation-pending-TC122",
+      "subject_id": "TC122"
+    },
+    {
+      "action": "opened",
+      "batch_id": 2,
+      "owner": "ADMIN-01",
+      "reason": "review packet omits the current confirmed travel cancellation context",
+      "record_id": "ISS-decision-invalid-D-C121-1-claim-administration-1",
+      "source_ids": [],
+      "subject_id": "D-C121-1-claim-administration-1"
+    },
+    {
+      "action": "opened",
+      "batch_id": 2,
+      "owner": "ADMIN-01",
+      "reason": "review packet omits the current confirmed travel cancellation context",
+      "record_id": "ISS-decision-invalid-D-C121-1-claim-budget_owner-1",
+      "source_ids": [],
+      "subject_id": "D-C121-1-claim-budget_owner-1"
+    },
+    {
+      "action": "opened",
+      "batch_id": 2,
+      "owner": "ADMIN-01",
+      "reason": "review packet omits the current confirmed travel cancellation context",
+      "record_id": "ISS-decision-invalid-D-C121-1-claim-supervisor-1",
+      "source_ids": [],
+      "subject_id": "D-C121-1-claim-supervisor-1"
+    },
+    {
+      "action": "opened",
+      "batch_id": 2,
+      "owner": "ADMIN-01",
+      "reason": "review packet omits the current confirmed travel cancellation context",
+      "record_id": "ISS-decision-invalid-D-C18-1-claim-administration-1",
+      "source_ids": [],
+      "subject_id": "D-C18-1-claim-administration-1"
+    },
+    {
+      "action": "opened",
+      "batch_id": 2,
+      "owner": "ADMIN-01",
+      "reason": "review packet omits the current confirmed travel cancellation context",
+      "record_id": "ISS-decision-invalid-D-C18-1-claim-budget_owner-1",
+      "source_ids": [],
+      "subject_id": "D-C18-1-claim-budget_owner-1"
+    },
+    {
+      "action": "opened",
+      "batch_id": 2,
+      "owner": "ADMIN-01",
+      "reason": "review packet omits the current confirmed travel cancellation context",
+      "record_id": "ISS-decision-invalid-D-C18-1-claim-supervisor-1",
+      "source_ids": [],
+      "subject_id": "D-C18-1-claim-supervisor-1"
+    },
+    {
+      "action": "opened",
+      "batch_id": 2,
+      "owner": "ADMIN-01",
+      "reason": "Required administration review response is missing for this claim revision.",
+      "record_id": "ISS-decision-pending-C121-r1-administration",
+      "source_ids": [],
+      "subject_id": "C121"
+    },
+    {
+      "action": "opened",
+      "batch_id": 2,
+      "owner": "LEAD-01",
+      "reason": "Required budget_owner review response is missing for this claim revision.",
+      "record_id": "ISS-decision-pending-C121-r1-budget_owner",
+      "source_ids": [],
+      "subject_id": "C121"
+    },
+    {
+      "action": "opened",
+      "batch_id": 2,
+      "owner": "SUP-01",
+      "reason": "Required supervisor review response is missing for this claim revision.",
+      "record_id": "ISS-decision-pending-C121-r1-supervisor",
+      "source_ids": [],
+      "subject_id": "C121"
+    },
+    {
+      "action": "opened",
+      "batch_id": 2,
+      "owner": "ADMIN-01",
+      "reason": "Required administration review response is missing for this claim revision.",
+      "record_id": "ISS-decision-pending-C18-r1-administration",
+      "source_ids": [],
+      "subject_id": "C18"
+    },
+    {
+      "action": "opened",
+      "batch_id": 2,
+      "owner": "LEAD-01",
+      "reason": "Required budget_owner review response is missing for this claim revision.",
+      "record_id": "ISS-decision-pending-C18-r1-budget_owner",
+      "source_ids": [],
+      "subject_id": "C18"
+    },
+    {
+      "action": "opened",
+      "batch_id": 2,
+      "owner": "SUP-01",
+      "reason": "Required supervisor review response is missing for this claim revision.",
+      "record_id": "ISS-decision-pending-C18-r1-supervisor",
+      "source_ids": [],
+      "subject_id": "C18"
+    },
+    {
+      "action": "opened",
+      "batch_id": 2,
+      "owner": "FIN-01",
+      "reason": "A material change or post-payment adjustment occurred after Finance accepted/cancelled the request; current Finance resolution is missing.",
+      "record_id": "ISS-finance-resolution-required-C18-r1",
+      "source_ids": [],
+      "subject_id": "REQ-C18"
+    },
+    {
+      "action": "updated",
+      "batch_id": 2,
+      "owner": "EMP-01",
+      "reason": "Confirmed cancellation TC121 requires exact Finance cost disposition on this claim revision and fresh review.",
+      "record_id": "ISS-line-C121-r1-COST-121-1",
+      "source_ids": [
+        "initial-claims:C121:r1:p120",
+        "receipts:R-COST-121",
+        "receipts:R-COST-121:p102",
+        "travel-cancellations:TC121",
+        "travel-registers:FX:FX-EUR",
+        "travel-registers:Merchant payments:COST-121",
+        "travel-registers:Merchant payments:M-COST-121"
+      ],
+      "subject_id": "COST-121"
+    },
+    {
+      "action": "opened",
+      "batch_id": 2,
+      "owner": "EMP-01",
+      "reason": "Confirmed cancellation TC018 requires exact Finance cost disposition on this claim revision and fresh review.",
+      "record_id": "ISS-line-C18-r1-COST-18-1",
+      "source_ids": [
+        "initial-claims:C18:r1:p18",
+        "receipts:R-COST-18",
+        "receipts:R-COST-18:p9",
+        "travel-cancellations:TC018",
+        "travel-registers:FX:FX-EUR",
+        "travel-registers:Merchant payments:COST-18",
+        "travel-registers:Merchant payments:M-COST-18"
+      ],
+      "subject_id": "COST-18"
+    },
+    {
+      "action": "opened",
+      "batch_id": 2,
+      "owner": "FIN-01",
+      "reason": "Net confirmed paid amount exceeds the current authorized obligation.",
+      "record_id": "ISS-overpayment-C20-r1",
+      "source_ids": [],
+      "subject_id": "REQ-C20"
+    },
+    {
+      "action": "resolved",
+      "batch_id": 3,
+      "owner": "ADMIN-01",
+      "reason": "The matching evidence or current authorized response arrived; unrelated work items remain open.",
+      "record_id": "ISS-decision-invalid-D-C121-1-claim-administration-1",
+      "subject_id": "D-C121-1-claim-administration-1"
+    },
+    {
+      "action": "resolved",
+      "batch_id": 3,
+      "owner": "ADMIN-01",
+      "reason": "The matching evidence or current authorized response arrived; unrelated work items remain open.",
+      "record_id": "ISS-decision-invalid-D-C121-1-claim-budget_owner-1",
+      "subject_id": "D-C121-1-claim-budget_owner-1"
+    },
+    {
+      "action": "resolved",
+      "batch_id": 3,
+      "owner": "ADMIN-01",
+      "reason": "The matching evidence or current authorized response arrived; unrelated work items remain open.",
+      "record_id": "ISS-decision-invalid-D-C121-1-claim-supervisor-1",
+      "subject_id": "D-C121-1-claim-supervisor-1"
+    },
+    {
+      "action": "resolved",
+      "batch_id": 3,
+      "owner": "ADMIN-01",
+      "reason": "The matching evidence or current authorized response arrived; unrelated work items remain open.",
+      "record_id": "ISS-decision-invalid-D-C18-1-claim-administration-1",
+      "subject_id": "D-C18-1-claim-administration-1"
+    },
+    {
+      "action": "resolved",
+      "batch_id": 3,
+      "owner": "ADMIN-01",
+      "reason": "The matching evidence or current authorized response arrived; unrelated work items remain open.",
+      "record_id": "ISS-decision-invalid-D-C18-1-claim-budget_owner-1",
+      "subject_id": "D-C18-1-claim-budget_owner-1"
+    },
+    {
+      "action": "resolved",
+      "batch_id": 3,
+      "owner": "ADMIN-01",
+      "reason": "The matching evidence or current authorized response arrived; unrelated work items remain open.",
+      "record_id": "ISS-decision-invalid-D-C18-1-claim-supervisor-1",
+      "subject_id": "D-C18-1-claim-supervisor-1"
+    },
+    {
+      "action": "opened",
+      "batch_id": 3,
+      "owner": "ADMIN-01",
+      "reason": "review packet omits the current confirmed travel cancellation context",
+      "record_id": "ISS-decision-invalid-D-C19-2-claim-administration-3",
+      "source_ids": [],
+      "subject_id": "D-C19-2-claim-administration-3"
+    },
+    {
+      "action": "opened",
+      "batch_id": 3,
+      "owner": "ADMIN-01",
+      "reason": "review packet omits the current confirmed travel cancellation context",
+      "record_id": "ISS-decision-invalid-D-C19-2-claim-budget_owner-3",
+      "source_ids": [],
+      "subject_id": "D-C19-2-claim-budget_owner-3"
+    },
+    {
+      "action": "opened",
+      "batch_id": 3,
+      "owner": "ADMIN-01",
+      "reason": "review packet omits the current confirmed travel cancellation context",
+      "record_id": "ISS-decision-invalid-D-C19-2-claim-supervisor-3",
+      "source_ids": [],
+      "subject_id": "D-C19-2-claim-supervisor-3"
+    },
+    {
+      "action": "resolved",
+      "batch_id": 3,
+      "owner": "SUP-01",
+      "reason": "The matching evidence or current authorized response arrived; unrelated work items remain open.",
+      "record_id": "ISS-decision-pending-C09-r1-supervisor",
+      "subject_id": "C09"
+    },
+    {
+      "action": "resolved",
+      "batch_id": 3,
+      "owner": "ADMIN-01",
+      "reason": "The matching evidence or current authorized response arrived; unrelated work items remain open.",
+      "record_id": "ISS-decision-pending-C12-r1-administration",
+      "subject_id": "C12"
+    },
+    {
+      "action": "resolved",
+      "batch_id": 3,
+      "owner": "LEAD-01",
+      "reason": "The matching evidence or current authorized response arrived; unrelated work items remain open.",
+      "record_id": "ISS-decision-pending-C12-r1-budget_owner",
+      "subject_id": "C12"
+    },
+    {
+      "action": "resolved",
+      "batch_id": 3,
+      "owner": "SUP-01",
+      "reason": "The matching evidence or current authorized response arrived; unrelated work items remain open.",
+      "record_id": "ISS-decision-pending-C12-r1-supervisor",
+      "subject_id": "C12"
+    },
+    {
+      "action": "resolved",
+      "batch_id": 3,
+      "owner": "ADMIN-01",
+      "reason": "The matching evidence or current authorized response arrived; unrelated work items remain open.",
+      "record_id": "ISS-decision-pending-C121-r1-administration",
+      "subject_id": "C121"
+    },
+    {
+      "action": "resolved",
+      "batch_id": 3,
+      "owner": "LEAD-01",
+      "reason": "The matching evidence or current authorized response arrived; unrelated work items remain open.",
+      "record_id": "ISS-decision-pending-C121-r1-budget_owner",
+      "subject_id": "C121"
+    },
+    {
+      "action": "resolved",
+      "batch_id": 3,
+      "owner": "SUP-01",
+      "reason": "The matching evidence or current authorized response arrived; unrelated work items remain open.",
+      "record_id": "ISS-decision-pending-C121-r1-supervisor",
+      "subject_id": "C121"
+    },
+    {
+      "action": "resolved",
+      "batch_id": 3,
+      "owner": "ADMIN-01",
+      "reason": "The matching evidence or current authorized response arrived; unrelated work items remain open.",
+      "record_id": "ISS-decision-pending-C18-r1-administration",
+      "subject_id": "C18"
+    },
+    {
+      "action": "resolved",
+      "batch_id": 3,
+      "owner": "LEAD-01",
+      "reason": "The matching evidence or current authorized response arrived; unrelated work items remain open.",
+      "record_id": "ISS-decision-pending-C18-r1-budget_owner",
+      "subject_id": "C18"
+    },
+    {
+      "action": "resolved",
+      "batch_id": 3,
+      "owner": "SUP-01",
+      "reason": "The matching evidence or current authorized response arrived; unrelated work items remain open.",
+      "record_id": "ISS-decision-pending-C18-r1-supervisor",
+      "subject_id": "C18"
+    },
+    {
+      "action": "opened",
+      "batch_id": 3,
+      "owner": "ADMIN-01",
+      "reason": "Required administration review response is missing for this claim revision.",
+      "record_id": "ISS-decision-pending-C18-r2-administration",
+      "source_ids": [],
+      "subject_id": "C18"
+    },
+    {
+      "action": "opened",
+      "batch_id": 3,
+      "owner": "LEAD-01",
+      "reason": "Required budget_owner review response is missing for this claim revision.",
+      "record_id": "ISS-decision-pending-C18-r2-budget_owner",
+      "source_ids": [],
+      "subject_id": "C18"
+    },
+    {
+      "action": "opened",
+      "batch_id": 3,
+      "owner": "SUP-01",
+      "reason": "Required supervisor review response is missing for this claim revision.",
+      "record_id": "ISS-decision-pending-C18-r2-supervisor",
+      "source_ids": [],
+      "subject_id": "C18"
+    },
+    {
+      "action": "opened",
+      "batch_id": 3,
+      "owner": "ADMIN-01",
+      "reason": "Required administration review response is missing for this claim revision.",
+      "record_id": "ISS-decision-pending-C19-r2-administration",
+      "source_ids": [],
+      "subject_id": "C19"
+    },
+    {
+      "action": "opened",
+      "batch_id": 3,
+      "owner": "LEAD-01",
+      "reason": "Required budget_owner review response is missing for this claim revision.",
+      "record_id": "ISS-decision-pending-C19-r2-budget_owner",
+      "source_ids": [],
+      "subject_id": "C19"
+    },
+    {
+      "action": "opened",
+      "batch_id": 3,
+      "owner": "SUP-01",
+      "reason": "Required supervisor review response is missing for this claim revision.",
+      "record_id": "ISS-decision-pending-C19-r2-supervisor",
+      "source_ids": [],
+      "subject_id": "C19"
+    },
+    {
+      "action": "resolved",
+      "batch_id": 3,
+      "owner": "FIN-01",
+      "reason": "The matching evidence or current authorized response arrived; unrelated work items remain open.",
+      "record_id": "ISS-finance-resolution-required-C18-r1",
+      "subject_id": "REQ-C18"
+    },
+    {
+      "action": "opened",
+      "batch_id": 3,
+      "owner": "FIN-01",
+      "reason": "A material change or post-payment adjustment occurred after Finance accepted/cancelled the request; current Finance resolution is missing.",
+      "record_id": "ISS-finance-resolution-required-C18-r2",
+      "source_ids": [],
+      "subject_id": "REQ-C18"
+    },
+    {
+      "action": "opened",
+      "batch_id": 3,
+      "owner": "FIN-01",
+      "reason": "A material change or post-payment adjustment occurred after Finance accepted/cancelled the request; current Finance resolution is missing.",
+      "record_id": "ISS-finance-resolution-required-C19-r2",
+      "source_ids": [],
+      "subject_id": "REQ-C19"
+    },
+    {
+      "action": "opened",
+      "batch_id": 3,
+      "owner": "FIN-01",
+      "reason": "A material change or post-payment adjustment occurred after Finance accepted/cancelled the request; current Finance resolution is missing.",
+      "record_id": "ISS-finance-resolution-required-C20-r1",
+      "source_ids": [],
+      "subject_id": "REQ-C20"
+    },
+    {
+      "action": "opened",
+      "batch_id": 3,
+      "owner": "EMP-01",
+      "reason": "Cost ID also appears in another claim but is not linked as an earlier claim.",
+      "record_id": "ISS-line-C03-r1-COST-03-1",
+      "source_ids": [
+        "initial-claims:C03:r1:p3",
+        "prior-claim:C24",
+        "receipts:R-COST-03",
+        "receipts:R-COST-03:p2",
+        "travel-registers:FX:FX-EUR",
+        "travel-registers:Merchant payments:COST-03",
+        "travel-registers:Merchant payments:M-COST-03"
+      ],
+      "subject_id": "COST-03"
+    },
+    {
+      "action": "resolved",
+      "batch_id": 3,
+      "owner": "EMP-01",
+      "reason": "The matching evidence or current authorized response arrived; unrelated work items remain open.",
+      "record_id": "ISS-line-C12-r1-COST-12-1",
+      "subject_id": "COST-12"
+    },
+    {
+      "action": "resolved",
+      "batch_id": 3,
+      "owner": "EMP-01",
+      "reason": "The matching evidence or current authorized response arrived; unrelated work items remain open.",
+      "record_id": "ISS-line-C121-r1-COST-121-1",
+      "subject_id": "COST-121"
+    },
+    {
+      "action": "resolved",
+      "batch_id": 3,
+      "owner": "EMP-01",
+      "reason": "The matching evidence or current authorized response arrived; unrelated work items remain open.",
+      "record_id": "ISS-line-C18-r1-COST-18-1",
+      "subject_id": "COST-18"
+    },
+    {
+      "action": "opened",
+      "batch_id": 3,
+      "owner": "EMP-01",
+      "reason": "Confirmed cancellation TC019 requires exact Finance cost disposition on this claim revision and fresh review.",
+      "record_id": "ISS-line-C19-r2-COST-19-1",
+      "source_ids": [
+        "claim-updates:C19:r2:p2",
+        "receipts:R-COST-19",
+        "receipts:R-COST-19:p10",
+        "travel-cancellations:TC019",
+        "travel-registers:FX:FX-EUR",
+        "travel-registers:Merchant payments:COST-19",
+        "travel-registers:Merchant payments:M-COST-19"
+      ],
+      "subject_id": "COST-19"
+    },
+    {
+      "action": "resolved",
+      "batch_id": 3,
+      "owner": "FIN-01",
+      "reason": "The matching evidence or current authorized response arrived; unrelated work items remain open.",
+      "record_id": "ISS-overpayment-C20-r1",
+      "subject_id": "REQ-C20"
+    },
+    {
+      "action": "resolved",
+      "batch_id": 3,
+      "owner": "ADMIN-01",
+      "reason": "The matching evidence or current authorized response arrived; unrelated work items remain open.",
+      "record_id": "ISS-return-D-C09-1-claim-budget_owner-1",
+      "subject_id": "D-C09-1-claim-budget_owner-1"
+    },
+    {
+      "action": "resolved",
+      "batch_id": 4,
+      "owner": "ADMIN-01",
+      "reason": "The matching evidence or current authorized response arrived; unrelated work items remain open.",
+      "record_id": "ISS-decision-invalid-D-C19-2-claim-administration-3",
+      "subject_id": "D-C19-2-claim-administration-3"
+    },
+    {
+      "action": "resolved",
+      "batch_id": 4,
+      "owner": "ADMIN-01",
+      "reason": "The matching evidence or current authorized response arrived; unrelated work items remain open.",
+      "record_id": "ISS-decision-invalid-D-C19-2-claim-budget_owner-3",
+      "subject_id": "D-C19-2-claim-budget_owner-3"
+    },
+    {
+      "action": "resolved",
+      "batch_id": 4,
+      "owner": "ADMIN-01",
+      "reason": "The matching evidence or current authorized response arrived; unrelated work items remain open.",
+      "record_id": "ISS-decision-invalid-D-C19-2-claim-supervisor-3",
+      "subject_id": "D-C19-2-claim-supervisor-3"
+    },
+    {
+      "action": "resolved",
+      "batch_id": 4,
+      "owner": "ADMIN-01",
+      "reason": "The matching evidence or current authorized response arrived; unrelated work items remain open.",
+      "record_id": "ISS-decision-pending-C19-r2-administration",
+      "subject_id": "C19"
+    },
+    {
+      "action": "resolved",
+      "batch_id": 4,
+      "owner": "LEAD-01",
+      "reason": "The matching evidence or current authorized response arrived; unrelated work items remain open.",
+      "record_id": "ISS-decision-pending-C19-r2-budget_owner",
+      "subject_id": "C19"
+    },
+    {
+      "action": "resolved",
+      "batch_id": 4,
+      "owner": "SUP-01",
+      "reason": "The matching evidence or current authorized response arrived; unrelated work items remain open.",
+      "record_id": "ISS-decision-pending-C19-r2-supervisor",
+      "subject_id": "C19"
+    },
+    {
+      "action": "resolved",
+      "batch_id": 4,
+      "owner": "FIN-01",
+      "reason": "The matching evidence or current authorized response arrived; unrelated work items remain open.",
+      "record_id": "ISS-finance-resolution-required-C19-r2",
+      "subject_id": "REQ-C19"
+    },
+    {
+      "action": "resolved",
+      "batch_id": 4,
+      "owner": "FIN-01",
+      "reason": "The matching evidence or current authorized response arrived; unrelated work items remain open.",
+      "record_id": "ISS-finance-resolution-required-C20-r1",
+      "subject_id": "REQ-C20"
+    },
+    {
+      "action": "resolved",
+      "batch_id": 4,
+      "owner": "EMP-01",
+      "reason": "The matching evidence or current authorized response arrived; unrelated work items remain open.",
+      "record_id": "ISS-line-C19-r2-COST-19-1",
+      "subject_id": "COST-19"
+    }
+  ],
+  "open_items": [
+    {
+      "blocking": false,
+      "claim_id": "C08",
+      "kind": "decision",
+      "owner": "ADMIN-01",
+      "reason": "Required administration review response is missing for this claim revision.",
+      "record_id": "ISS-decision-pending-C08-r1-administration",
+      "resolution_needed": "Receive the administration decision for C08 revision 1.",
+      "status": "open",
+      "subject_id": "C08"
+    },
+    {
+      "blocking": false,
+      "claim_id": "C08",
+      "kind": "decision",
+      "owner": "LEAD-01",
+      "reason": "Required budget_owner review response is missing for this claim revision.",
+      "record_id": "ISS-decision-pending-C08-r1-budget_owner",
+      "resolution_needed": "Receive the budget_owner decision for C08 revision 1.",
+      "status": "open",
+      "subject_id": "C08"
+    },
+    {
+      "blocking": false,
+      "claim_id": "C08",
+      "kind": "decision",
+      "owner": "SUP-01",
+      "reason": "Required supervisor review response is missing for this claim revision.",
+      "record_id": "ISS-decision-pending-C08-r1-supervisor",
+      "resolution_needed": "Receive the supervisor decision for C08 revision 1.",
+      "status": "open",
+      "subject_id": "C08"
+    },
+    {
+      "blocking": false,
+      "claim_id": "C10",
+      "kind": "decision",
+      "owner": "ADMIN-01",
+      "reason": "Required administration review response is missing for this claim revision.",
+      "record_id": "ISS-decision-pending-C10-r1-administration",
+      "resolution_needed": "Receive the administration decision for C10 revision 1.",
+      "status": "open",
+      "subject_id": "C10"
+    },
+    {
+      "blocking": false,
+      "claim_id": "C10",
+      "kind": "decision",
+      "owner": "LEAD-01",
+      "reason": "Required budget_owner review response is missing for this claim revision.",
+      "record_id": "ISS-decision-pending-C10-r1-budget_owner",
+      "resolution_needed": "Receive the budget_owner decision for C10 revision 1.",
+      "status": "open",
+      "subject_id": "C10"
+    },
+    {
+      "blocking": false,
+      "claim_id": "C10",
+      "kind": "decision",
+      "owner": "SUP-01",
+      "reason": "Required supervisor review response is missing for this claim revision.",
+      "record_id": "ISS-decision-pending-C10-r1-supervisor",
+      "resolution_needed": "Receive the supervisor decision for C10 revision 1.",
+      "status": "open",
+      "subject_id": "C10"
+    },
+    {
+      "blocking": false,
+      "claim_id": "C112",
+      "kind": "decision",
+      "owner": "ADMIN-01",
+      "reason": "Required administration review response is missing for this claim revision.",
+      "record_id": "ISS-decision-pending-C112-r1-administration",
+      "resolution_needed": "Receive the administration decision for C112 revision 1.",
+      "status": "open",
+      "subject_id": "C112"
+    },
+    {
+      "blocking": false,
+      "claim_id": "C112",
+      "kind": "decision",
+      "owner": "LEAD-01",
+      "reason": "Required budget_owner review response is missing for this claim revision.",
+      "record_id": "ISS-decision-pending-C112-r1-budget_owner",
+      "resolution_needed": "Receive the budget_owner decision for C112 revision 1.",
+      "status": "open",
+      "subject_id": "C112"
+    },
+    {
+      "blocking": false,
+      "claim_id": "C112",
+      "kind": "decision",
+      "owner": "SUP-01",
+      "reason": "Required supervisor review response is missing for this claim revision.",
+      "record_id": "ISS-decision-pending-C112-r1-supervisor",
+      "resolution_needed": "Receive the supervisor decision for C112 revision 1.",
+      "status": "open",
+      "subject_id": "C112"
+    },
+    {
+      "blocking": false,
+      "claim_id": "C113",
+      "kind": "decision",
+      "owner": "ADMIN-01",
+      "reason": "Required administration review response is missing for this claim revision.",
+      "record_id": "ISS-decision-pending-C113-r1-administration",
+      "resolution_needed": "Receive the administration decision for C113 revision 1.",
+      "status": "open",
+      "subject_id": "C113"
+    },
+    {
+      "blocking": false,
+      "claim_id": "C113",
+      "kind": "decision",
+      "owner": "LEAD-01",
+      "reason": "Required budget_owner review response is missing for this claim revision.",
+      "record_id": "ISS-decision-pending-C113-r1-budget_owner",
+      "resolution_needed": "Receive the budget_owner decision for C113 revision 1.",
+      "status": "open",
+      "subject_id": "C113"
+    },
+    {
+      "blocking": false,
+      "claim_id": "C113",
+      "kind": "decision",
+      "owner": "SUP-01",
+      "reason": "Required supervisor review response is missing for this claim revision.",
+      "record_id": "ISS-decision-pending-C113-r1-supervisor",
+      "resolution_needed": "Receive the supervisor decision for C113 revision 1.",
+      "status": "open",
+      "subject_id": "C113"
+    },
+    {
+      "blocking": false,
+      "claim_id": "C114",
+      "kind": "decision",
+      "owner": "ADMIN-01",
+      "reason": "Required administration review response is missing for this claim revision.",
+      "record_id": "ISS-decision-pending-C114-r1-administration",
+      "resolution_needed": "Receive the administration decision for C114 revision 1.",
+      "status": "open",
+      "subject_id": "C114"
+    },
+    {
+      "blocking": false,
+      "claim_id": "C114",
+      "kind": "decision",
+      "owner": "LEAD-01",
+      "reason": "Required budget_owner review response is missing for this claim revision.",
+      "record_id": "ISS-decision-pending-C114-r1-budget_owner",
+      "resolution_needed": "Receive the budget_owner decision for C114 revision 1.",
+      "status": "open",
+      "subject_id": "C114"
+    },
+    {
+      "blocking": false,
+      "claim_id": "C114",
+      "kind": "decision",
+      "owner": "SUP-01",
+      "reason": "Required supervisor review response is missing for this claim revision.",
+      "record_id": "ISS-decision-pending-C114-r1-supervisor",
+      "resolution_needed": "Receive the supervisor decision for C114 revision 1.",
+      "status": "open",
+      "subject_id": "C114"
+    },
+    {
+      "blocking": false,
+      "claim_id": "C116",
+      "kind": "decision",
+      "owner": "ADMIN-01",
+      "reason": "Required administration review response is missing for this claim revision.",
+      "record_id": "ISS-decision-pending-C116-r1-administration",
+      "resolution_needed": "Receive the administration decision for C116 revision 1.",
+      "status": "open",
+      "subject_id": "C116"
+    },
+    {
+      "blocking": false,
+      "claim_id": "C116",
+      "kind": "decision",
+      "owner": "LEAD-01",
+      "reason": "Required budget_owner review response is missing for this claim revision.",
+      "record_id": "ISS-decision-pending-C116-r1-budget_owner",
+      "resolution_needed": "Receive the budget_owner decision for C116 revision 1.",
+      "status": "open",
+      "subject_id": "C116"
+    },
+    {
+      "blocking": false,
+      "claim_id": "C116",
+      "kind": "decision",
+      "owner": "SUP-01",
+      "reason": "Required supervisor review response is missing for this claim revision.",
+      "record_id": "ISS-decision-pending-C116-r1-supervisor",
+      "resolution_needed": "Receive the supervisor decision for C116 revision 1.",
+      "status": "open",
+      "subject_id": "C116"
+    },
+    {
+      "blocking": false,
+      "claim_id": "C117",
+      "kind": "decision",
+      "owner": "ADMIN-01",
+      "reason": "Required administration review response is missing for this claim revision.",
+      "record_id": "ISS-decision-pending-C117-r1-administration",
+      "resolution_needed": "Receive the administration decision for C117 revision 1.",
+      "status": "open",
+      "subject_id": "C117"
+    },
+    {
+      "blocking": false,
+      "claim_id": "C117",
+      "kind": "decision",
+      "owner": "LEAD-01",
+      "reason": "Required budget_owner review response is missing for this claim revision.",
+      "record_id": "ISS-decision-pending-C117-r1-budget_owner",
+      "resolution_needed": "Receive the budget_owner decision for C117 revision 1.",
+      "status": "open",
+      "subject_id": "C117"
+    },
+    {
+      "blocking": false,
+      "claim_id": "C117",
+      "kind": "decision",
+      "owner": "SUP-01",
+      "reason": "Required supervisor review response is missing for this claim revision.",
+      "record_id": "ISS-decision-pending-C117-r1-supervisor",
+      "resolution_needed": "Receive the supervisor decision for C117 revision 1.",
+      "status": "open",
+      "subject_id": "C117"
+    },
+    {
+      "blocking": false,
+      "claim_id": "C118",
+      "kind": "decision",
+      "owner": "ADMIN-01",
+      "reason": "Required administration review response is missing for this claim revision.",
+      "record_id": "ISS-decision-pending-C118-r1-administration",
+      "resolution_needed": "Receive the administration decision for C118 revision 1.",
+      "status": "open",
+      "subject_id": "C118"
+    },
+    {
+      "blocking": false,
+      "claim_id": "C118",
+      "kind": "decision",
+      "owner": "LEAD-01",
+      "reason": "Required budget_owner review response is missing for this claim revision.",
+      "record_id": "ISS-decision-pending-C118-r1-budget_owner",
+      "resolution_needed": "Receive the budget_owner decision for C118 revision 1.",
+      "status": "open",
+      "subject_id": "C118"
+    },
+    {
+      "blocking": false,
+      "claim_id": "C118",
+      "kind": "decision",
+      "owner": "SUP-01",
+      "reason": "Required supervisor review response is missing for this claim revision.",
+      "record_id": "ISS-decision-pending-C118-r1-supervisor",
+      "resolution_needed": "Receive the supervisor decision for C118 revision 1.",
+      "status": "open",
+      "subject_id": "C118"
+    },
+    {
+      "blocking": false,
+      "claim_id": "C119",
+      "kind": "decision",
+      "owner": "DIR-01",
+      "reason": "Required director review response is missing for this claim revision.",
+      "record_id": "ISS-decision-pending-C119-r1-director",
+      "resolution_needed": "Receive the director decision for C119 revision 1.",
+      "status": "open",
+      "subject_id": "C119"
+    },
+    {
+      "blocking": false,
+      "claim_id": "C13",
+      "kind": "decision",
+      "owner": "ADMIN-01",
+      "reason": "Required administration review response is missing for this claim revision.",
+      "record_id": "ISS-decision-pending-C13-r1-administration",
+      "resolution_needed": "Receive the administration decision for C13 revision 1.",
+      "status": "open",
+      "subject_id": "C13"
+    },
+    {
+      "blocking": false,
+      "claim_id": "C13",
+      "kind": "decision",
+      "owner": "LEAD-01",
+      "reason": "Required budget_owner review response is missing for this claim revision.",
+      "record_id": "ISS-decision-pending-C13-r1-budget_owner",
+      "resolution_needed": "Receive the budget_owner decision for C13 revision 1.",
+      "status": "open",
+      "subject_id": "C13"
+    },
+    {
+      "blocking": false,
+      "claim_id": "C13",
+      "kind": "decision",
+      "owner": "SUP-01",
+      "reason": "Required supervisor review response is missing for this claim revision.",
+      "record_id": "ISS-decision-pending-C13-r1-supervisor",
+      "resolution_needed": "Receive the supervisor decision for C13 revision 1.",
+      "status": "open",
+      "subject_id": "C13"
+    },
+    {
+      "blocking": false,
+      "claim_id": "C14",
+      "kind": "decision",
+      "owner": "SUP-01",
+      "reason": "Required supervisor review response is missing for this claim revision.",
+      "record_id": "ISS-decision-pending-C14-r1-supervisor",
+      "resolution_needed": "Receive the supervisor decision for C14 revision 1.",
+      "status": "open",
+      "subject_id": "C14"
+    },
+    {
+      "blocking": false,
+      "claim_id": "C15",
+      "kind": "decision",
+      "owner": "ADMIN-01",
+      "reason": "Required administration review response is missing for this claim revision.",
+      "record_id": "ISS-decision-pending-C15-r1-administration",
+      "resolution_needed": "Receive the administration decision for C15 revision 1.",
+      "status": "open",
+      "subject_id": "C15"
+    },
+    {
+      "blocking": false,
+      "claim_id": "C15",
+      "kind": "decision",
+      "owner": "LEAD-01",
+      "reason": "Required budget_owner review response is missing for this claim revision.",
+      "record_id": "ISS-decision-pending-C15-r1-budget_owner",
+      "resolution_needed": "Receive the budget_owner decision for C15 revision 1.",
+      "status": "open",
+      "subject_id": "C15"
+    },
+    {
+      "blocking": false,
+      "claim_id": "C15",
+      "kind": "decision",
+      "owner": "SUP-01",
+      "reason": "Required supervisor review response is missing for this claim revision.",
+      "record_id": "ISS-decision-pending-C15-r1-supervisor",
+      "resolution_needed": "Receive the supervisor decision for C15 revision 1.",
+      "status": "open",
+      "subject_id": "C15"
+    },
+    {
+      "blocking": false,
+      "claim_id": "C18",
+      "kind": "decision",
+      "owner": "ADMIN-01",
+      "reason": "Required administration review response is missing for this claim revision.",
+      "record_id": "ISS-decision-pending-C18-r2-administration",
+      "resolution_needed": "Receive the administration decision for C18 revision 2.",
+      "status": "open",
+      "subject_id": "C18"
+    },
+    {
+      "blocking": false,
+      "claim_id": "C18",
+      "kind": "decision",
+      "owner": "LEAD-01",
+      "reason": "Required budget_owner review response is missing for this claim revision.",
+      "record_id": "ISS-decision-pending-C18-r2-budget_owner",
+      "resolution_needed": "Receive the budget_owner decision for C18 revision 2.",
+      "status": "open",
+      "subject_id": "C18"
+    },
+    {
+      "blocking": false,
+      "claim_id": "C18",
+      "kind": "decision",
+      "owner": "SUP-01",
+      "reason": "Required supervisor review response is missing for this claim revision.",
+      "record_id": "ISS-decision-pending-C18-r2-supervisor",
+      "resolution_needed": "Receive the supervisor decision for C18 revision 2.",
+      "status": "open",
+      "subject_id": "C18"
+    },
+    {
+      "blocking": false,
+      "claim_id": "C21",
+      "kind": "decision",
+      "owner": "SUP-01",
+      "reason": "Required supervisor review response is missing for this claim revision.",
+      "record_id": "ISS-decision-pending-C21-r1-supervisor",
+      "resolution_needed": "Receive the supervisor decision for C21 revision 1.",
+      "status": "open",
+      "subject_id": "C21"
+    },
+    {
+      "blocking": false,
+      "claim_id": "C22",
+      "kind": "decision",
+      "owner": "ADMIN-01",
+      "reason": "Required administration review response is missing for this claim revision.",
+      "record_id": "ISS-decision-pending-C22-r1-administration",
+      "resolution_needed": "Receive the administration decision for C22 revision 1.",
+      "status": "open",
+      "subject_id": "C22"
+    },
+    {
+      "blocking": false,
+      "claim_id": "C22",
+      "kind": "decision",
+      "owner": "LEAD-01",
+      "reason": "Required budget_owner review response is missing for this claim revision.",
+      "record_id": "ISS-decision-pending-C22-r1-budget_owner",
+      "resolution_needed": "Receive the budget_owner decision for C22 revision 1.",
+      "status": "open",
+      "subject_id": "C22"
+    },
+    {
+      "blocking": false,
+      "claim_id": "C22",
+      "kind": "decision",
+      "owner": "SUP-01",
+      "reason": "Required supervisor review response is missing for this claim revision.",
+      "record_id": "ISS-decision-pending-C22-r1-supervisor",
+      "resolution_needed": "Receive the supervisor decision for C22 revision 1.",
+      "status": "open",
+      "subject_id": "C22"
+    },
+    {
+      "blocking": false,
+      "claim_id": "C23",
+      "kind": "decision",
+      "owner": "ADMIN-01",
+      "reason": "Required administration review response is missing for this claim revision.",
+      "record_id": "ISS-decision-pending-C23-r1-administration",
+      "resolution_needed": "Receive the administration decision for C23 revision 1.",
+      "status": "open",
+      "subject_id": "C23"
+    },
+    {
+      "blocking": false,
+      "claim_id": "C23",
+      "kind": "decision",
+      "owner": "LEAD-01",
+      "reason": "Required budget_owner review response is missing for this claim revision.",
+      "record_id": "ISS-decision-pending-C23-r1-budget_owner",
+      "resolution_needed": "Receive the budget_owner decision for C23 revision 1.",
+      "status": "open",
+      "subject_id": "C23"
+    },
+    {
+      "blocking": false,
+      "claim_id": "C23",
+      "kind": "decision",
+      "owner": "SUP-01",
+      "reason": "Required supervisor review response is missing for this claim revision.",
+      "record_id": "ISS-decision-pending-C23-r1-supervisor",
+      "resolution_needed": "Receive the supervisor decision for C23 revision 1.",
+      "status": "open",
+      "subject_id": "C23"
+    },
+    {
+      "blocking": false,
+      "claim_id": "C25",
+      "kind": "decision",
+      "owner": "ADMIN-01",
+      "reason": "Required administration review response is missing for this claim revision.",
+      "record_id": "ISS-decision-pending-C25-r1-administration",
+      "resolution_needed": "Receive the administration decision for C25 revision 1.",
+      "status": "open",
+      "subject_id": "C25"
+    },
+    {
+      "blocking": false,
+      "claim_id": "C25",
+      "kind": "decision",
+      "owner": "LEAD-01",
+      "reason": "Required budget_owner review response is missing for this claim revision.",
+      "record_id": "ISS-decision-pending-C25-r1-budget_owner",
+      "resolution_needed": "Receive the budget_owner decision for C25 revision 1.",
+      "status": "open",
+      "subject_id": "C25"
+    },
+    {
+      "blocking": false,
+      "claim_id": "C25",
+      "kind": "decision",
+      "owner": "SUP-01",
+      "reason": "Required supervisor review response is missing for this claim revision.",
+      "record_id": "ISS-decision-pending-C25-r1-supervisor",
+      "resolution_needed": "Receive the supervisor decision for C25 revision 1.",
+      "status": "open",
+      "subject_id": "C25"
+    },
+    {
+      "blocking": false,
+      "claim_id": "C26",
+      "kind": "decision",
+      "owner": "ADMIN-01",
+      "reason": "Required administration review response is missing for this claim revision.",
+      "record_id": "ISS-decision-pending-C26-r1-administration",
+      "resolution_needed": "Receive the administration decision for C26 revision 1.",
+      "status": "open",
+      "subject_id": "C26"
+    },
+    {
+      "blocking": false,
+      "claim_id": "C26",
+      "kind": "decision",
+      "owner": "LEAD-01",
+      "reason": "Required budget_owner review response is missing for this claim revision.",
+      "record_id": "ISS-decision-pending-C26-r1-budget_owner",
+      "resolution_needed": "Receive the budget_owner decision for C26 revision 1.",
+      "status": "open",
+      "subject_id": "C26"
+    },
+    {
+      "blocking": false,
+      "claim_id": "C26",
+      "kind": "decision",
+      "owner": "SUP-01",
+      "reason": "Required supervisor review response is missing for this claim revision.",
+      "record_id": "ISS-decision-pending-C26-r1-supervisor",
+      "resolution_needed": "Receive the supervisor decision for C26 revision 1.",
+      "status": "open",
+      "subject_id": "C26"
+    },
+    {
+      "claim_id": "C18",
+      "kind": "finance",
+      "owner": "FIN-01",
+      "reason": "A material change or post-payment adjustment occurred after Finance accepted/cancelled the request; current Finance resolution is missing.",
+      "record_id": "ISS-finance-resolution-required-C18-r2",
+      "resolution_needed": "Finance supplies an explicit resolution for the exact current obligation and preserves the original transfers.",
+      "status": "open",
+      "subject_id": "REQ-C18",
+      "trigger_event_ids": [
+        "F-C18-2",
+        "F-C18-3",
+        "F-C18-accepted"
+      ]
+    },
+    {
+      "claim_id": "C03",
+      "claim_revision": 1,
+      "cost_id": "COST-03",
+      "kind": "line",
+      "owner": "EMP-01",
+      "reason": "Cost ID also appears in another claim but is not linked as an earlier claim.",
+      "record_id": "ISS-line-C03-r1-COST-03-1",
+      "resolution_needed": "Resolve COST-03 on C03 revision 1 with matching source evidence or authorized Finance input.",
+      "source_ids": [
+        "initial-claims:C03:r1:p3",
+        "prior-claim:C24",
+        "receipts:R-COST-03",
+        "receipts:R-COST-03:p2",
+        "travel-registers:FX:FX-EUR",
+        "travel-registers:Merchant payments:COST-03",
+        "travel-registers:Merchant payments:M-COST-03"
+      ],
+      "status": "open",
+      "subject_id": "COST-03"
+    },
+    {
+      "claim_id": "C08",
+      "claim_revision": 1,
+      "cost_id": "COST-08",
+      "kind": "line",
+      "owner": "EMP-01",
+      "reason": "Merchant payment evidence is missing or duplicated.",
+      "record_id": "ISS-line-C08-r1-COST-08-1",
+      "resolution_needed": "Resolve COST-08 on C08 revision 1 with matching source evidence or authorized Finance input.",
+      "source_ids": [
+        "initial-claims:C08:r1:p8",
+        "receipts:R-COST-08",
+        "receipts:R-COST-08:p4",
+        "travel-registers:Merchant payments:COST-08"
+      ],
+      "status": "open",
+      "subject_id": "COST-08"
+    },
+    {
+      "claim_id": "C08",
+      "claim_revision": 1,
+      "cost_id": "COST-08",
+      "kind": "line",
+      "owner": "EMP-01",
+      "reason": "Employee payment date is unavailable for cap and FX selection.",
+      "record_id": "ISS-line-C08-r1-COST-08-2",
+      "resolution_needed": "Resolve COST-08 on C08 revision 1 with matching source evidence or authorized Finance input.",
+      "source_ids": [
+        "initial-claims:C08:r1:p8",
+        "receipts:R-COST-08",
+        "receipts:R-COST-08:p4",
+        "travel-registers:Merchant payments:COST-08"
+      ],
+      "status": "open",
+      "subject_id": "COST-08"
+    },
+    {
+      "claim_id": "C10",
+      "claim_revision": 1,
+      "cost_id": "COST-10",
+      "kind": "line",
+      "owner": "EMP-01",
+      "reason": "International trip has late_permit; a reimbursement waiver is not supplied for this cost.",
+      "record_id": "ISS-line-C10-r1-COST-10-1",
+      "resolution_needed": "Resolve COST-10 on C10 revision 1 with matching source evidence or authorized Finance input.",
+      "source_ids": [
+        "initial-claims:C10:r1:p10",
+        "receipts:R-COST-10",
+        "receipts:R-COST-10:p5",
+        "travel-registers:FX:FX-EUR",
+        "travel-registers:Merchant payments:COST-10",
+        "travel-registers:Merchant payments:M-COST-10"
+      ],
+      "status": "open",
+      "subject_id": "COST-10"
+    },
+    {
+      "claim_id": "C110",
+      "claim_revision": 1,
+      "cost_id": "COST-110-1",
+      "kind": "line",
+      "owner": "EMP-03",
+      "reason": "Exact payment-date FX rate is missing or ambiguous.",
+      "record_id": "ISS-line-C110-r1-COST-110-1-1",
+      "resolution_needed": "Resolve COST-110-1 on C110 revision 1 with matching source evidence or authorized Finance input.",
+      "source_ids": [
+        "initial-claims:C110:r1:p109",
+        "receipts:R-COST-110-1",
+        "receipts:R-COST-110-1:p93",
+        "travel-registers:Merchant payments:COST-110-1",
+        "travel-registers:Merchant payments:M-COST-110-1"
+      ],
+      "status": "open",
+      "subject_id": "COST-110-1"
+    },
+    {
+      "claim_id": "C111",
+      "claim_revision": 1,
+      "cost_id": "COST-111-1",
+      "kind": "line",
+      "owner": "EMP-03",
+      "reason": "Exact payment-date FX rate is missing or ambiguous.",
+      "record_id": "ISS-line-C111-r1-COST-111-1-1",
+      "resolution_needed": "Resolve COST-111-1 on C111 revision 1 with matching source evidence or authorized Finance input.",
+      "source_ids": [
+        "initial-claims:C111:r1:p110",
+        "receipts:R-COST-111-1",
+        "receipts:R-COST-111-1:p94",
+        "travel-registers:Merchant payments:COST-111-1",
+        "travel-registers:Merchant payments:M-COST-111-1"
+      ],
+      "status": "open",
+      "subject_id": "COST-111-1"
+    },
+    {
+      "claim_id": "C112",
+      "claim_revision": 1,
+      "cost_id": "COST-112-1",
+      "kind": "line",
+      "owner": "EMP-03",
+      "reason": "Exact payment-date FX rate is missing or ambiguous.",
+      "record_id": "ISS-line-C112-r1-COST-112-1-1",
+      "resolution_needed": "Resolve COST-112-1 on C112 revision 1 with matching source evidence or authorized Finance input.",
+      "source_ids": [
+        "initial-claims:C112:r1:p111",
+        "receipts:R-COST-112-1",
+        "receipts:R-COST-112-1:p94",
+        "travel-registers:Merchant payments:COST-112-1",
+        "travel-registers:Merchant payments:M-COST-112-1"
+      ],
+      "status": "open",
+      "subject_id": "COST-112-1"
+    },
+    {
+      "claim_id": "C112",
+      "claim_revision": 1,
+      "cost_id": "COST-112-1",
+      "kind": "line",
+      "owner": "EMP-03",
+      "reason": "Late filing after 2026-09-01 has no matching Finance exception.",
+      "record_id": "ISS-line-C112-r1-COST-112-1-2",
+      "resolution_needed": "Resolve COST-112-1 on C112 revision 1 with matching source evidence or authorized Finance input.",
+      "source_ids": [
+        "initial-claims:C112:r1:p111",
+        "receipts:R-COST-112-1",
+        "receipts:R-COST-112-1:p94",
+        "travel-registers:Merchant payments:COST-112-1",
+        "travel-registers:Merchant payments:M-COST-112-1"
+      ],
+      "status": "open",
+      "subject_id": "COST-112-1"
+    },
+    {
+      "claim_id": "C113",
+      "claim_revision": 1,
+      "cost_id": "COST-113-1",
+      "kind": "line",
+      "owner": "EMP-03",
+      "reason": "Exact payment-date FX rate is missing or ambiguous.",
+      "record_id": "ISS-line-C113-r1-COST-113-1-1",
+      "resolution_needed": "Resolve COST-113-1 on C113 revision 1 with matching source evidence or authorized Finance input.",
+      "source_ids": [
+        "initial-claims:C113:r1:p112",
+        "receipts:R-COST-113-1",
+        "receipts:R-COST-113-1:p95",
+        "travel-registers:Merchant payments:COST-113-1",
+        "travel-registers:Merchant payments:M-COST-113-1"
+      ],
+      "status": "open",
+      "subject_id": "COST-113-1"
+    },
+    {
+      "claim_id": "C114",
+      "claim_revision": 1,
+      "cost_id": "COST-114-2",
+      "kind": "line",
+      "owner": "EMP-03",
+      "reason": "Merchant payment evidence is missing or duplicated.",
+      "record_id": "ISS-line-C114-r1-COST-114-2-1",
+      "resolution_needed": "Resolve COST-114-2 on C114 revision 1 with matching source evidence or authorized Finance input.",
+      "source_ids": [
+        "initial-claims:C114:r1:p113",
+        "receipts:R-COST-114-2",
+        "receipts:R-COST-114-2:p96",
+        "travel-registers:Merchant payments:COST-114-2"
+      ],
+      "status": "open",
+      "subject_id": "COST-114-2"
+    },
+    {
+      "claim_id": "C114",
+      "claim_revision": 1,
+      "cost_id": "COST-114-2",
+      "kind": "line",
+      "owner": "EMP-03",
+      "reason": "Employee payment date is unavailable for cap and FX selection.",
+      "record_id": "ISS-line-C114-r1-COST-114-2-2",
+      "resolution_needed": "Resolve COST-114-2 on C114 revision 1 with matching source evidence or authorized Finance input.",
+      "source_ids": [
+        "initial-claims:C114:r1:p113",
+        "receipts:R-COST-114-2",
+        "receipts:R-COST-114-2:p96",
+        "travel-registers:Merchant payments:COST-114-2"
+      ],
+      "status": "open",
+      "subject_id": "COST-114-2"
+    },
+    {
+      "claim_id": "C116",
+      "claim_revision": 1,
+      "cost_id": "COST-116-1",
+      "kind": "line",
+      "owner": "EMP-03",
+      "reason": "Applicable lodging/meals cap is missing or ambiguous for destination, currency, and payment date.",
+      "record_id": "ISS-line-C116-r1-COST-116-1-1",
+      "resolution_needed": "Resolve COST-116-1 on C116 revision 1 with matching source evidence or authorized Finance input.",
+      "source_ids": [
+        "initial-claims:C116:r1:p115",
+        "receipts:R-COST-116-1",
+        "receipts:R-COST-116-1:p97",
+        "travel-registers:FX:FX-USD",
+        "travel-registers:Merchant payments:COST-116-1",
+        "travel-registers:Merchant payments:M-COST-116-1"
+      ],
+      "status": "open",
+      "subject_id": "COST-116-1"
+    },
+    {
+      "claim_id": "C116",
+      "claim_revision": 1,
+      "cost_id": "COST-116-2",
+      "kind": "line",
+      "owner": "EMP-03",
+      "reason": "Exact payment-date FX rate is missing or ambiguous.",
+      "record_id": "ISS-line-C116-r1-COST-116-2-1",
+      "resolution_needed": "Resolve COST-116-2 on C116 revision 1 with matching source evidence or authorized Finance input.",
+      "source_ids": [
+        "initial-claims:C116:r1:p115",
+        "receipts:R-COST-116-2",
+        "receipts:R-COST-116-2:p98",
+        "travel-registers:Merchant payments:COST-116-2",
+        "travel-registers:Merchant payments:M-COST-116-2"
+      ],
+      "status": "open",
+      "subject_id": "COST-116-2"
+    },
+    {
+      "claim_id": "C117",
+      "claim_revision": 1,
+      "cost_id": "COST-117-1",
+      "kind": "line",
+      "owner": "EMP-03",
+      "reason": "Unknown expense category 'entertainment'.",
+      "record_id": "ISS-line-C117-r1-COST-117-1-1",
+      "resolution_needed": "Resolve COST-117-1 on C117 revision 1 with matching source evidence or authorized Finance input.",
+      "source_ids": [
+        "initial-claims:C117:r1:p116",
+        "receipts:R-COST-117-1",
+        "receipts:R-COST-117-1:p98",
+        "travel-registers:FX:FX-EUR",
+        "travel-registers:Merchant payments:COST-117-1",
+        "travel-registers:Merchant payments:M-COST-117-1"
+      ],
+      "status": "open",
+      "subject_id": "COST-117-1"
+    },
+    {
+      "claim_id": "C117",
+      "claim_revision": 1,
+      "cost_id": "COST-117-1",
+      "kind": "line",
+      "owner": "EMP-03",
+      "reason": "Expense category has no defined cap rule.",
+      "record_id": "ISS-line-C117-r1-COST-117-1-2",
+      "resolution_needed": "Resolve COST-117-1 on C117 revision 1 with matching source evidence or authorized Finance input.",
+      "source_ids": [
+        "initial-claims:C117:r1:p116",
+        "receipts:R-COST-117-1",
+        "receipts:R-COST-117-1:p98",
+        "travel-registers:FX:FX-EUR",
+        "travel-registers:Merchant payments:COST-117-1",
+        "travel-registers:Merchant payments:M-COST-117-1"
+      ],
+      "status": "open",
+      "subject_id": "COST-117-1"
+    },
+    {
+      "claim_id": "C22",
+      "claim_revision": 1,
+      "cost_id": "COST-22",
+      "kind": "line",
+      "owner": "EMP-01",
+      "reason": "Exact payment-date FX rate is missing or ambiguous.",
+      "record_id": "ISS-line-C22-r1-COST-22-1",
+      "resolution_needed": "Resolve COST-22 on C22 revision 1 with matching source evidence or authorized Finance input.",
+      "source_ids": [
+        "initial-claims:C22:r1:p22",
+        "receipts:R-COST-22",
+        "receipts:R-COST-22:p11",
+        "travel-registers:Merchant payments:COST-22",
+        "travel-registers:Merchant payments:M-COST-22"
+      ],
+      "status": "open",
+      "subject_id": "COST-22"
+    },
+    {
+      "claim_id": "C23",
+      "claim_revision": 1,
+      "cost_id": "COST-23",
+      "kind": "line",
+      "owner": "EMP-01",
+      "reason": "Applicable lodging/meals cap is missing or ambiguous for destination, currency, and payment date.",
+      "record_id": "ISS-line-C23-r1-COST-23-1",
+      "resolution_needed": "Resolve COST-23 on C23 revision 1 with matching source evidence or authorized Finance input.",
+      "source_ids": [
+        "initial-claims:C23:r1:p23",
+        "receipts:R-COST-23",
+        "receipts:R-COST-23:p12",
+        "travel-registers:FX:FX-EUR",
+        "travel-registers:Merchant payments:COST-23",
+        "travel-registers:Merchant payments:M-COST-23"
+      ],
+      "status": "open",
+      "subject_id": "COST-23"
+    },
+    {
+      "claim_id": "C25",
+      "claim_revision": 1,
+      "cost_id": "COST-25",
+      "kind": "line",
+      "owner": "EMP-01",
+      "reason": "International trip has permit_unapproved; a reimbursement waiver is not supplied for this cost.",
+      "record_id": "ISS-line-C25-r1-COST-25-1",
+      "resolution_needed": "Resolve COST-25 on C25 revision 1 with matching source evidence or authorized Finance input.",
+      "source_ids": [
+        "initial-claims:C25:r1:p24",
+        "receipts:R-COST-25",
+        "receipts:R-COST-25:p14",
+        "travel-registers:FX:FX-EUR",
+        "travel-registers:Merchant payments:COST-25",
+        "travel-registers:Merchant payments:M-COST-25"
+      ],
+      "status": "open",
+      "subject_id": "COST-25"
+    },
+    {
+      "claim_id": "C21",
+      "claim_revision": 1,
+      "kind": "repair",
+      "owner": "ADMIN-01",
+      "reason": "Obtain funding decision.",
+      "record_id": "ISS-return-D-C21-1-claim-budget_owner-1",
+      "repair_owner": null,
+      "repair_owner_missing": true,
+      "resolution_needed": "Obtain the requested evidence or decision, record its repair owner, then submit a new subject revision for review.",
+      "status": "open",
+      "subject_id": "D-C21-1-claim-budget_owner-1"
+    },
+    {
+      "blocking": false,
+      "claim_id": "C09",
+      "claim_revision": 1,
+      "kind": "source-quality",
+      "owner": "ADMIN-01",
+      "reason": "The return record does not name a repair owner, although the interview requires one.",
+      "record_id": "ISS-return-owner-missing-D-C09-1-claim-budget_owner-1",
+      "repair_owner": null,
+      "resolution_needed": "Operations obtain and record the named repair owner; do not infer who performed the repair.",
+      "status": "open",
+      "subject_id": "D-C09-1-claim-budget_owner-1"
+    },
+    {
+      "blocking": false,
+      "claim_id": "C21",
+      "claim_revision": 1,
+      "kind": "source-quality",
+      "owner": "ADMIN-01",
+      "reason": "The return record does not name a repair owner, although the interview requires one.",
+      "record_id": "ISS-return-owner-missing-D-C21-1-claim-budget_owner-1",
+      "repair_owner": null,
+      "resolution_needed": "Operations obtain and record the named repair owner; do not infer who performed the repair.",
+      "status": "open",
+      "subject_id": "D-C21-1-claim-budget_owner-1"
+    }
+  ],
+  "run_id": "baseline-20261206"
+}
