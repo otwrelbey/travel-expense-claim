@@ -4,7 +4,7 @@ Reusable Codex Skill and local batch processor for the fictional Alderbridge Pro
 
 ## Current state
 
-The first source-binding/Skill commit is a9fe1ab. Entire reports enabled hooks, but `entire checkpoint list` found zero committed checkpoints and `entire checkpoint list --pending --json` returned an empty list. The user directed continuation despite that missing capture. The processor and batch outputs are now built from freshly retained native sources; the absent Entire checkpoint remains an audit limitation and is not represented as captured work.
+The initial source-binding/Skill commit a9fe1ab predates Entire session capture. The processor and batch-output commit f26fec2 has Entire checkpoint 01M975B25W29SZWCK4MQC1GKVP attached. The baseline outputs use freshly retained native sources.
 
 ## Assignment authority
 
@@ -56,3 +56,12 @@ The verifier checks retained source hashes, the four schema-valid chained batche
 Approvals, eligibility exceptions, travel permission, business cancellation confirmations, Finance resolutions, and real payment actions remain human-owned. The processor consumes only supplied scenario decisions and outcomes. Do not treat a proposed/accepted request as a transfer or infer missing data as zero. Report missing or inaccessible source scope rather than using stale files or paraphrases.
 
 The baseline source set is synthetic and tied to the exercise clock 2026-11-15 Europe/Amsterdam. Computer time does not change that case clock. No real employee, bank, accounting, or travel booking system is connected.
+
+## Project links and interview rule
+
+- Full Project D task: https://private-pecorino-70e.notion.site/Travel-expense-claim-Task-and-submission-3da0b700541e81249039eff895f77c98
+- Project D Work Sim: https://work-sim.catalyte.ai/s/project-d-travel-expense-claim
+- Entire setup lesson: https://classroom.google.com/c/ODcyMjA4NTkwNDk2/m/ODc0NzI2NzQzMzQ2/details
+- Original template repository: https://github.com/GitRollTraining/travel-expense-claim
+
+Conduct the stakeholder interview yourself and write your own questions. Do not connect a coding agent or another AI to run, script, or automate the interview. Preserve each complete Work Sim Markdown export unchanged under interviews/ and commit it with the code. If an export is unavailable, contact the facilitator.
