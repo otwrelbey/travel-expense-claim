@@ -1,0 +1,1 @@
+Install the entire.io command-line tool if it is not installed. Then enable it in this repository for Codex with entire enable -y --agent codex, and show me the output of entire status.\
