@@ -26,30 +26,45 @@ The observed live policy page and review packets identify POL-2026.2, although t
 
 Python 3.11 or newer is required. Install dependencies with `python -m pip install -r requirements.txt`. The processor reads retained XLSX/PDF bytes and writes only local run artifacts.
 
+## Prepare a run
+
+For each new run, freshly read the five native sources and retain the complete content under `artifacts/runs/<run-id>/sources/`. Create `sources.json` with the read status, URL, observed version, locator, timezone-aware observation time, retained path, and SHA-256 for each source. The preflight checks manifest fields, file hashes, workbook tabs, searchable PDF page coverage, and the case clock before any batch can be sealed:
+
+    python scripts/prepare_run.py --run-id <run-id>
+
+Preflight validates the retained bundle and declared scope. It cannot prove that a live source was freshly read; the operator must verify that through the browser or supported export/API route.
+
 ## Run batches
 
-From the repository root, process batches in order. Each batch writes a sealed schema-version-2 snapshot chained to its predecessor and refreshes the current report, claims CSV, and repair queue.
+From the repository root, run the batches in order with one command. The runner preflights the source bundle, resumes only from a contiguous sealed-batch prefix, stops at the first failed batch, and verifies the resulting chain and handoff files.
 
-    python scripts/process_claims.py --run-id baseline-20261206 --batch 1
-    python scripts/process_claims.py --run-id baseline-20261206 --batch 2
-    python scripts/process_claims.py --run-id baseline-20261206 --batch 3
-    python scripts/process_claims.py --run-id baseline-20261206 --batch 4
+    python scripts/run_batches.py --run-id <run-id> --through-batch 4
 
-Replaying an already sealed batch is explicit:
+An already-sealed run is left unchanged and verified. For an explicit deterministic replay of the latest batch, use:
 
-    python scripts/process_claims.py --run-id baseline-20261206 --batch 4 --replay
+    python scripts/process_claims.py --run-id <run-id> --batch 4 --replay
 
-An identical replay is a no-op. If retained inputs or reconstructed output differ from the sealed snapshot, the processor stops and requires a new run ID; it does not rewrite history. The included baseline source bundle was freshly exported/read for this run. For a future run, create a new run folder, retain fresh exports for all five sources, and create its source manifest before processing.
+An identical replay is a no-op. If retained inputs or reconstructed output differ from sealed outputs, the processor stops and requires a new run ID; it does not rewrite history. The included baseline source bundle was freshly exported/read for its run. A future run needs a new run folder, fresh source reads, and a new source manifest.
+
+The checked-in baseline outputs remain sealed. Their report predates the field-level delta and owner rollup; those formatting improvements apply to new runs. Replaying the old baseline may therefore flag the expected report difference, and must not be used to rewrite it.
 
 ## Outputs and verification
 
 Each run contains sources.json, retained source files, one snapshot per consumed batch under batches/, claims.csv, report.md, and repair-queue.json. The snapshot chain binds each source manifest and predecessor by SHA-256. The JSON Schema at snapshot.schema.json validates the public snapshot shape; the processor also checks input hashes, duplicate identifiers, source links, event payloads, and cross-file references.
 
-The report separates process status from authorization and financial status. Held or rejected work is a partial result, not a successful reimbursement. Unresolved items name an owner, reason, required evidence/decision, and next action where the sources provide one. Missing repair-owner names remain open with an Operations follow-up to obtain the owner.
+The report separates process status from authorization and financial status. Its change summary names only fields that actually changed, and its owner summary groups work without removing the individual issue records below it. Held or rejected work is a partial result, not a successful reimbursement. Unresolved items name an owner, reason, required evidence/decision, and next action where the sources provide one. Missing repair-owner names remain open with an Operations follow-up to obtain the owner.
 
-    python scripts/verify_run.py --run-id baseline-20261206
+    python scripts/verify_run.py --run-id <run-id> --through-batch 4
 
-The verifier checks retained source hashes, the four schema-valid chained batches, and key case outcomes. Replay checks the sealed processor outputs. Read report.md and repair-queue.json for the operational handoff. Preserve the prior run before importing a new authorized batch or source version.
+The verifier checks retained source hashes, schema-valid batch snapshots, predecessor hashes, and consistency across the snapshot, queue, report, and claims CSV. Run baseline regression checks with:
+
+    python -m unittest discover -s tests
+
+Read report.md and repair-queue.json for the operational handoff. Preserve the prior run before importing a new authorized batch or source version.
+
+## Entire checkpoint handoff
+
+After a commit, confirm it appears in `entire checkpoint list` and inspect it with `entire checkpoint explain <commit-or-checkpoint>`. If the active Codex session was not captured, use `entire session attach` without `--force` first. Review its proposed commit rewrite or transcript upload and obtain the user's approval before applying the previewed action.
 
 ## Handoff and limits
 

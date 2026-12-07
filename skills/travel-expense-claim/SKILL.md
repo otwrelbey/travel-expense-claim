@@ -18,9 +18,9 @@ Use the source-provided case clock and arrival batch, not the computer’s curre
 ## Run
 
 1. Read this repository’s README and snapshot.schema.json. For a new run, read all five native sources and retain/hash the exports before processing. For a replay, verify the prior source manifest and hashes first.
-2. Read the exact batch inputs and cumulative predecessor state. Process batches in arrival order, preserving each earlier snapshot. Validate IDs, revisions, evidence, currency precision, arrival boundaries, and event payloads before admitting state.
-3. Run scripts/process_claims.py for one batch at a time. A later batch requires its predecessor snapshot. Use --replay only for an already sealed batch; an output difference requires a new run ID and an explanation.
-4. Inspect report.md, claims.csv, repair-queue.json, and the current snapshot. Confirm source hashes, predecessor hash, schema, counts, and case-level state transitions before handoff.
+2. Run scripts/prepare_run.py for the selected run ID. It checks the manifest, retained hashes, workbook tabs, PDF page coverage, and case clock. It cannot prove fresh live access; confirm the source reads and observed scope yourself.
+3. Run scripts/run_batches.py with --run-id and --through-batch. It processes batches in arrival order, resumes only from a contiguous sealed prefix, stops on the first failure, and verifies the result. Use scripts/process_claims.py for a single batch or explicit replay. An output difference requires a new run ID and an explanation.
+4. Inspect report.md, claims.csv, repair-queue.json, and the current snapshot. Confirm source hashes, predecessor hash, schema, counts, and case-level state transitions before handoff. The report groups issue counts by owner while retaining every issue record and its source-specific follow-up.
 
 The processor creates local drafts and reports only. It does not send requests, book travel, issue payments, or decide discretionary business questions. Import only trainer-supplied decision and Finance outcomes, bound to the exact subject, revision, role, actor, and source version. Keep rejected/stale imports visible and out of current authorization.
 

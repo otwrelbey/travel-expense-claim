@@ -1483,7 +1483,18 @@ def render_report(snapshot: dict[str, Any], queue: dict[str, Any], claims_csv_pa
         if changed:
             for claim, old in changed[:80]:
                 if old:
-                    lines.append(f"- {claim['claim_id']}: revision/status/amount/payment changed from r{old['revision']} {old['status']} to r{claim['revision']} {claim['status']} (allowed {old['allowed_cents']}→{claim['allowed_cents']} cents; paid {old['paid_cents']}→{claim['paid_cents']} cents).")
+                    details = []
+                    if old["revision"] != claim["revision"]:
+                        details.append(f"revision r{old['revision']}→r{claim['revision']}")
+                    if old["status"] != claim["status"]:
+                        details.append(f"status {old['status']}→{claim['status']}")
+                    if old["allowed_cents"] != claim["allowed_cents"]:
+                        before_allowed = "unknown" if old["allowed_cents"] is None else f"€{old['allowed_cents']/100:,.2f}"
+                        after_allowed = "unknown" if claim["allowed_cents"] is None else f"€{claim['allowed_cents']/100:,.2f}"
+                        details.append(f"allowed {before_allowed}→{after_allowed}")
+                    if old["paid_cents"] != claim["paid_cents"]:
+                        details.append(f"net paid €{old['paid_cents']/100:,.2f}→€{claim['paid_cents']/100:,.2f}")
+                    lines.append(f"- {claim['claim_id']}: " + "; ".join(details) + ".")
                 else:
                     lines.append(f"- {claim['claim_id']}: first claim record arrived in batch {snapshot['batch_id']} at revision {claim['revision']}.")
         else:
@@ -1502,6 +1513,14 @@ def render_report(snapshot: dict[str, Any], queue: dict[str, Any], claims_csv_pa
         lines.append("No-claim cancellation processes: " + ", ".join(c["cancellation_id"] for c in no_claim) + ". No claim rows were invented.")
     lines.extend(["", "## Financial and operational work remaining", ""])
     if open_issues:
+        by_owner: dict[str, list[dict[str, Any]]] = defaultdict(list)
+        for issue in open_issues:
+            by_owner[str(issue.get("owner") or "Unassigned")].append(issue)
+        lines.extend(["### Work grouped by owner", "", "| Owner | Open items | Work types |", "|---|---:|---|"])
+        for owner, items in sorted(by_owner.items()):
+            kinds = ", ".join(f"{kind} ({count})" for kind, count in sorted(Counter(i.get("kind", "other") for i in items).items()))
+            lines.append(f"| {owner} | {len(items)} | {kinds} |")
+        lines.extend(["", "### Individual open items", ""])
         for issue in open_issues:
             lines.append(f"- **{issue['record_id']}** — {issue['reason']} Owner: {issue['owner']}. Next: {issue['resolution_needed']}")
     else:
